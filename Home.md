@@ -24,12 +24,13 @@ Welcome to the nipalsMCIA wiki!
 
 Joaquin
 - [ ] Fix coloring
+- [ ] Replace coloring with color_col
+- [ ] Replace color_func with color_pal
 - [ ] Ensure parameter names are consistent across functions
 - [ ] Finish the Math tutorial
 - [ ] Finish the Bioinformatics Tutorial
 - [ ] Make sure eigenvalues add up to one
 - [ ] Stitch together vignette 1
-- [ ] Replace coloring with color_col
 
 Max & Anna
 - [ ] Normalize eigenvalues by contribution to variance (block level processing)
