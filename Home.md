@@ -30,6 +30,7 @@ Joaquin
 - [ ] Finish the Bioinformatics Tutorial
 - [ ] Make sure eigenvalues add up to one
 - [ ] Stitch together vignette 1
+- [ ] @Edel Upload single-cell data
 
 Max & Anna
 - [ ] Finish the Math tutorial
