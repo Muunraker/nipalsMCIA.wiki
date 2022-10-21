@@ -27,12 +27,12 @@ Joaquin
 - [ ] Replace coloring with color_col
 - [ ] Replace color_func with color_pal
 - [ ] Ensure parameter names are consistent across functions
-- [ ] Finish the Math tutorial
 - [ ] Finish the Bioinformatics Tutorial
 - [ ] Make sure eigenvalues add up to one
 - [ ] Stitch together vignette 1
 
 Max & Anna
+- [ ] Finish the Math tutorial
 - [ ] Normalize eigenvalues by contribution to variance (block level processing)
 - [ ] Add different types of block-level preprocessing (Main included in <paper> - divide by the number of columns, etc)
 - [ ] Convert package to Bioconductor format 
