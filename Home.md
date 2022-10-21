@@ -1,6 +1,21 @@
 Welcome to the nipalsMCIA wiki!
 
-# Task List
+## Development Instructions
+1) Update functions
+2) Run devtools::load_all()
+3) Test function
+4) Re-oxygenize using:
+
+  ```
+   library(roxygen2)
+   oxygenize()
+  ```
+5) To test in vignette, you have one of two options:
+  - A) Run devtools::load_all() within the vignette
+  - B) Re-install the package using `devtools::install()`
+
+
+## Task List
 
 - [ ] Fix coloring
 - [ ] Ensure parameter names are consistent across functions
