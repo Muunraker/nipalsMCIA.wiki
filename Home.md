@@ -23,3 +23,4 @@ Welcome to the nipalsMCIA wiki!
 - [ ] Finish the Bioinformatics Tutorial
 - [ ] Make sure eigenvalues add up to one
 - [ ] Stitch together vignette 1
+- [ ] Replace coloring with color_col
