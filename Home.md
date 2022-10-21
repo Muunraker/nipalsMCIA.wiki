@@ -8,9 +8,9 @@ Welcome to the nipalsMCIA wiki!
 
   ```
    library(roxygen2)
-   oxygenize()
+   roxygenize()
   ```
-5) To test in vignette, you have one of two options:
+5) To test in the vignette, you have one of two options:
   - A) Run devtools::load_all() within the vignette
   - B) Re-install the package using `devtools::install()`
 
