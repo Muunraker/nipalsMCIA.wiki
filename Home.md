@@ -3,6 +3,7 @@ Welcome to the nipalsMCIA wiki!
 ## Development Instructions
 1) Update functions
 2) Run devtools::load_all()
+3) Update the DESCRIPTION file as you add new third-party packages
 3) Test function
 4) Re-oxygenize using:
 
