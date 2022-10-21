@@ -22,6 +22,7 @@ Welcome to the nipalsMCIA wiki!
 
 ## Task List
 
+Joaquin
 - [ ] Fix coloring
 - [ ] Ensure parameter names are consistent across functions
 - [ ] Finish the Math tutorial
@@ -29,6 +30,8 @@ Welcome to the nipalsMCIA wiki!
 - [ ] Make sure eigenvalues add up to one
 - [ ] Stitch together vignette 1
 - [ ] Replace coloring with color_col
+
+Max & Anna
 - [ ] Normalize eigenvalues by contribution to variance (block level processing)
 - [ ] Add different types of block-level preprocessing (Main included in <paper> - divide by the number of columns, etc)
 - [ ] Convert package to Bioconductor format 
