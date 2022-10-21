@@ -15,6 +15,10 @@ Welcome to the nipalsMCIA wiki!
   - A) Run devtools::load_all() within the vignette
   - B) Re-install the package using `devtools::install()`
 
+6) Run bioc check / r build check and report errors
+
+
+
 
 ## Task List
 
@@ -25,3 +29,17 @@ Welcome to the nipalsMCIA wiki!
 - [ ] Make sure eigenvalues add up to one
 - [ ] Stitch together vignette 1
 - [ ] Replace coloring with color_col
+- [ ] Normalize eigenvalues by contribution to variance (block level processing)
+- [ ] Add different types of block-level preprocessing (Main included in <paper> - divide by the number of columns, etc)
+- [ ] Convert package to Bioconductor format 
+- [ ] @Max - Take another pass at math of vignette 1
+- [ ] Change metadata_NCI60 to dataframe format 
+- [ ] Change block normalizing to variance not standard deviation (?) - Currently dividing by the stdev [sqrt(total variance)]
+- [ ] Largest eigenvalue from result of NIPALS? - reduce the number of calculations by removing svds and using <Max description> - speedup
+
+
+
+
+
+
+
