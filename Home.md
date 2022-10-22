@@ -62,11 +62,10 @@ For more information, especially on uploading multiple files at the same time, c
 ## Task List
 
 Joaquin
-- [ ] Fix coloring
-- [ ] Ensure parameter names are consistent across functions
 - [ ] Finish the Bioinformatics Tutorial
 - [x] @Edel Upload single-cell data
 - [x] Stitch together vignette 1
+- [x] Fix coloring
 - [x] Replace coloring with color_col
 - [x] Replace color_func with color_pal
 
@@ -80,6 +79,7 @@ Max & Anna
 - [ ] Largest eigenvalue from result of NIPALS? - reduce the number of calculations by removing svds and using <Max description> - speedup
 
 All
+- [ ] Ensure parameter names are consistent across functions
 - [ ] Change metadata_NCI60 to dataframe format 
 - [ ] Convert package to Bioconductor format 
 
