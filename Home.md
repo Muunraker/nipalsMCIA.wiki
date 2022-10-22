@@ -5,20 +5,19 @@ Welcome to the nipalsMCIA wiki!
 ### Package Re-installation 
 During your everyday changes to the package, you will have to deal with the following steps. 
 1) Update functions
-2) Run devtools::load_all()
-3) Update the DESCRIPTION file as you add new third-party packages
+2) Run `devtools::load_all()` 
 3) Test function
-4) Re-oxygenize using:
-
+4) Update the DESCRIPTION file as you add new third-party packages
+5) Re-oxygenize using:
   ```
    library(roxygen2)
    roxygenize()
   ```
-5) To test in the vignette, you have one of two options:
-  - A) Run devtools::load_all() within the vignette
+6) To test in the vignette, you have one of two options:
+  - A) Run `devtools::load_all()` within the vignette
   - B) Re-install the package using `devtools::install()`
 
-6) Run bioc check / r build check and report errors
+7) Run bioc check / r build check and report errors
 
 ### Upload and Downloading Large Files to Github
 This has always been really tricky but luckily R has our (piggy)backs with `piggyback` https://docs.ropensci.org/piggyback/articles/intro.html. Here are the instructions to download data from the repository: 
