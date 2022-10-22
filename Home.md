@@ -63,23 +63,26 @@ For more information, especially on uploading multiple files at the same time, c
 
 Joaquin
 - [ ] Fix coloring
-- [ ] Replace coloring with color_col
-- [ ] Replace color_func with color_pal
 - [ ] Ensure parameter names are consistent across functions
 - [ ] Finish the Bioinformatics Tutorial
-- [ ] @Edel Upload single-cell data
+- [x] @Edel Upload single-cell data
 - [x] Stitch together vignette 1
+- [x] Replace coloring with color_col
+- [x] Replace color_func with color_pal
 
 Max & Anna
 - [ ] Finish the Math tutorial
 - [ ] Make sure eigenvalues add up to one
 - [ ] Normalize eigenvalues by contribution to variance (block level processing)
 - [ ] Add different types of block-level preprocessing (Main included in <paper> - divide by the number of columns, etc)
-- [ ] Convert package to Bioconductor format 
 - [ ] @Max - Take another pass at math of vignette 1
-- [ ] Change metadata_NCI60 to dataframe format 
 - [ ] Change block normalizing to variance not standard deviation (?) - Currently dividing by the stdev [sqrt(total variance)]
 - [ ] Largest eigenvalue from result of NIPALS? - reduce the number of calculations by removing svds and using <Max description> - speedup
+
+All
+- [ ] Change metadata_NCI60 to dataframe format 
+- [ ] Convert package to Bioconductor format 
+
 
 
 
