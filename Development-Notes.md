@@ -1,4 +1,4 @@
-### Package Re-installation 
+# Package Re-installation 
 During your everyday changes to the package, you will have to deal with the following steps. 
 1) Update functions
 2) Run `devtools::load_all()` 
@@ -16,7 +16,7 @@ During your everyday changes to the package, you will have to deal with the foll
 7) Run `devtools::build_vignettes()` to rebuild the vignettes
 7) Run `bioc check` / `r build check` and report errors
 
-### Upload and Downloading Large Files to Github
+# Upload and Downloading Large Files to Github
 This has always been really tricky but luckily R has our (piggy)backs with `piggyback` https://docs.ropensci.org/piggyback/articles/intro.html. Here are the instructions to download data from the repository: 
 
 **Install piggyback**
