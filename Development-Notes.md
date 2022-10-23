@@ -67,9 +67,10 @@ Although it is thoroughly covered here: https://bioconductor.org/developers/pack
     R CMD check .
     ```
     **Run within R**
+    Note: using capture.output to save the output to file
     ```    
     library(BiocCheck)
-    BiocCheck('.', checkDir="bioc_check")
+    capture.output(BiocCheck('.'), "biocCheck.txt")  
     ```
     Source: http://bioconductor.org/developers/how-to/buildingPackagesForBioc/#:~:text=Back%20to%20top%20%5D-,bioccheck,-If%20you%20look 
   - Unit tests are highly recommended
