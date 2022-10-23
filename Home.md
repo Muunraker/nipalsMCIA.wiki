@@ -21,6 +21,7 @@ Max & Anna
 - [ ] Largest eigenvalue from result of NIPALS? - reduce the number of calculations by removing svds and using <Max description> - speedup
 
 All
+- [ ] Update the `inst/CITATION` file
 - [ ] Ensure parameter names are consistent across functions
 - [ ] Convert package to Bioconductor format 
 - [x] Change metadata_NCI60 to dataframe format 
