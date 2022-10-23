@@ -66,11 +66,14 @@ Although it is thoroughly covered here: https://bioconductor.org/developers/pack
     BiocCheck(pathToPkg)
     ```
     Source: http://bioconductor.org/developers/how-to/buildingPackagesForBioc/#:~:text=Back%20to%20top%20%5D-,bioccheck,-If%20you%20look 
-  - Provide unit tests 
+  - Unit tests are highly recommended
   - Write a citation file (must be created in `inst/CITATION` and check it with `readCitationFile("inst/CITATION")`
+  - Best Practices: https://bioconductor.org/developers/package-guidelines/#:~:text=9.%20r%20code%20and%20best%20practices
 - Resources
   - We have to first upload to the development section of Bioconductor: https://bioconductor.org/packages/devel/BiocViews.html#___Software
   - Step by step tutorial using RStudio as written by Bioconductor: http://bioconductor.org/developers/how-to/buildingPackagesForBioc/
   - Detail developer information: http://bioconductor.org/developers/
   - Bioconductor Packages: Development, Maintenance, and Peer Review - https://contributions.bioconductor.org/package-maintenance.html#package-maintenance
+  - Querying Web Resources - Helpful when you absolutely need to use online data - https://contributions.bioconductor.org/querying-web-resources.html
+  - Caching of files might be important in particular cases - BiocFileCache - https://bioconductor.org/packages/release/bioc/html/BiocFileCache.html
 
