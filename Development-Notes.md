@@ -58,18 +58,25 @@ For more information, especially on uploading multiple files at the same time, c
 Although it is thoroughly covered here: https://bioconductor.org/developers/package-guidelines/, I just want to understand things we may be missing ourselves. 
 - Code:
   - Our package must successfully complete R CMD build and R CMD check without ERRORs or WARNINGs, but it must also pass a bunch of other requirements 
-    intended to make sure that your code is well documented and that it will integrate well into the rest of the project. Bioconductor provides BiocCheck
-    to facilitate this check:
+    intended to make sure that your code is well documented and that it will integrate well into the rest of the project. These other requirements are
+    checked using `BiocCheck`. Note: You must run `R CMD check` first. Pasting the code below for convenience, everything must be run from within the
+    root nipalsMCIA directory. 
+   
+    **Run within the console**
+    ```
+    R CMD check .
+    ```
+    **Run within R**
     ```    
     library(BiocCheck)
-    pathToPkg <- file.path("..","MyPkg")
-    BiocCheck(pathToPkg)
+    BiocCheck('.', checkDir="bioc_check")
     ```
     Source: http://bioconductor.org/developers/how-to/buildingPackagesForBioc/#:~:text=Back%20to%20top%20%5D-,bioccheck,-If%20you%20look 
   - Unit tests are highly recommended
   - Write a citation file (must be created in `inst/CITATION` and check it with `readCitationFile("inst/CITATION")`
   - Best Practices: https://bioconductor.org/developers/package-guidelines/#:~:text=9.%20r%20code%20and%20best%20practices
-- Resources
+- Other Resources
+  - **Bioconductor Package Submissions** - https://contributions.bioconductor.org/bioconductor-package-submissions.html
   - We have to first upload to the development section of Bioconductor: https://bioconductor.org/packages/devel/BiocViews.html#___Software
   - Step by step tutorial using RStudio as written by Bioconductor: http://bioconductor.org/developers/how-to/buildingPackagesForBioc/
   - Detail developer information: http://bioconductor.org/developers/
