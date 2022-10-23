@@ -4,6 +4,7 @@ Welcome to the nipalsMCIA wiki! On this page we have the tasks but please visit 
 
 Joaquin
 - [ ] Finish the Bioinformatics Tutorial
+- [ ] Explain custom colors
 - [x] @Edel Upload single-cell data
 - [x] Stitch together vignette 1
 - [x] Fix coloring
