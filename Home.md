@@ -22,8 +22,8 @@ Max & Anna
 
 All
 - [ ] Ensure parameter names are consistent across functions
-- [ ] Change metadata_NCI60 to dataframe format 
 - [ ] Convert package to Bioconductor format 
+- [x] Change metadata_NCI60 to dataframe format 
 
 
 
