@@ -54,6 +54,6 @@ Note: re-running this code will simply replace the old file so there's no need t
 
 For more information, especially on uploading multiple files at the same time, check out: https://docs.ropensci.org/piggyback/articles/intro.html
 
-## Uploading to Bioconductor
+## Uploading to Bioconductor  
 Although it is thoroughly covered here: https://bioconductor.org/developers/package-guidelines/, I just want to understand things we may be missing ourselves. 
 - 
