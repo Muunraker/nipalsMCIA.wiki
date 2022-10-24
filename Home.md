@@ -31,6 +31,7 @@ All
   - [ ] Thoroughly implement R Code and Best Practices
   - [ ] Ensure parameter names are consistent across functions
   - [ ] Submit a git issue to https://github.com/Bioconductor/Contributions
+- [ ] Make a logo
 - [x] Change metadata_NCI60 to dataframe format 
 
 
