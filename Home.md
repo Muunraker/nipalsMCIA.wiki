@@ -24,6 +24,7 @@ All
 - [ ] Convert package to Bioconductor format (Notes in Development Notes page)
   - [ ] Thoroughly implement R Code and Best Practices
   - [ ] Ensure parameter names are consistent across functions
+- [ ] Ask lab members to test out the package
 - [ ] Update the `inst/CITATION` file
 - [ ] Update the NEWS file
 - [x] Change metadata_NCI60 to dataframe format 
