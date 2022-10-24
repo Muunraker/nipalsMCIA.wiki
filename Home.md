@@ -25,6 +25,7 @@ All
   - [ ] Thoroughly implement R Code and Best Practices
   - [ ] Ensure parameter names are consistent across functions
 - [ ] Update the `inst/CITATION` file
+- [ ] Update the NEWS file
 - [x] Change metadata_NCI60 to dataframe format 
 
 
