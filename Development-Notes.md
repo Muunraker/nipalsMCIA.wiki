@@ -79,6 +79,7 @@ Although it is thoroughly covered here: https://bioconductor.org/developers/pack
 - Other Resources
   - **Bioconductor Package Submissions** - https://contributions.bioconductor.org/bioconductor-package-submissions.html
   - **Starting the Submission Process** - https://github.com/Bioconductor/Contributions
+  - Version Numbering - https://contributions.bioconductor.org/versionnum.html
   - We have to first upload to the development section of Bioconductor: https://bioconductor.org/packages/devel/BiocViews.html#___Software
   - Step by step tutorial using RStudio as written by Bioconductor: http://bioconductor.org/developers/how-to/buildingPackagesForBioc/
   - Detail developer information: http://bioconductor.org/developers/
