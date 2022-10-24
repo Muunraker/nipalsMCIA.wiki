@@ -56,7 +56,7 @@ For more information, especially on uploading multiple files at the same time, c
 
 # Uploading to Bioconductor  
 Although it is thoroughly covered here: https://bioconductor.org/developers/package-guidelines/, I just want to understand things we may be missing ourselves. 
-- Code:
+- Code & Steps to Check our Build:
   - Our package must successfully complete R CMD build and R CMD check without ERRORs or WARNINGs, but it must also pass a bunch of other requirements 
     intended to make sure that your code is well documented and that it will integrate well into the rest of the project. These other requirements are
     checked using `BiocCheck`. Note: You must run `R CMD check` first. Pasting the code below for convenience, everything must be run from within the
