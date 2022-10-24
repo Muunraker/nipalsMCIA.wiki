@@ -1,5 +1,7 @@
 Welcome to the nipalsMCIA wiki! On this page we have the tasks but please visit **Development Instructions** for codes that are important for development of our package.
 
+Last Modification: 10/24/2022 @ 4:08pm (UTC) - 9:08am (PT) - 12:08pm (ET)
+
 # Task List
 
 Joaquin
@@ -21,12 +23,14 @@ Max & Anna
 - [ ] Largest eigenvalue from result of NIPALS? - reduce the number of calculations by removing svds and using <Max description> - speedup
 
 All
-- [ ] Convert package to Bioconductor format (Notes in Development Notes page)
-  - [ ] Thoroughly implement R Code and Best Practices
-  - [ ] Ensure parameter names are consistent across functions
+- [ ] Discuss having unit tests
 - [ ] Ask lab members to test out the package
 - [ ] Update the `inst/CITATION` file
 - [ ] Update the NEWS file
+- [ ] Convert package to Bioconductor format (Notes in Development Notes page)
+  - [ ] Thoroughly implement R Code and Best Practices
+  - [ ] Ensure parameter names are consistent across functions
+  - [ ] Submit a git issue to https://github.com/Bioconductor/Contributions
 - [x] Change metadata_NCI60 to dataframe format 
 
 
