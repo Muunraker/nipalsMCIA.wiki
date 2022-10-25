@@ -22,6 +22,9 @@ Max & Anna
 - [ ] Change block normalizing to variance not standard deviation (?) - Currently dividing by the stdev [sqrt(total variance)]
 - [ ] Largest eigenvalue from result of NIPALS? - reduce the number of calculations by removing svds and using <Max description> - speedup
 
+Anna
+- [ ] Add additional description to Vignette 3
+
 All
 - [ ] Discuss having unit tests
 - [ ] Ask lab members to test out the package
