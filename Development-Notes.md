@@ -62,10 +62,17 @@ Although it is thoroughly covered here: https://bioconductor.org/developers/pack
     checked using `BiocCheck`. Note: You must run `R CMD check` first. Pasting the code below for convenience, everything must be run from within the
     root nipalsMCIA directory. 
    
-    **Run within the console**
+    **Run within the console or R session**
     ```
+    # console version
     R CMD check .
     ```
+
+    ```
+    # R session version
+    devtools.check()
+    ```
+
     **Run within R**
     Note: using capture.output to save the output to file
     ```    
