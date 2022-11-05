@@ -70,7 +70,7 @@ Although it is thoroughly covered here: https://bioconductor.org/developers/pack
 
     ```
     # R session version
-    devtools.check()
+    devtools::check()
     ```
 
     **Run within R**
