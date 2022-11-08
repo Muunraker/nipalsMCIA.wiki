@@ -29,20 +29,29 @@ Edel
 - [ ] Single cell
 	- [ ] Test out the inclusion of single-cell data (from various sources)
 		- [ ] Check the data sizes
+		- [ ] Save the Seurat object as a Rda
 	- [ ] Show how to pull and process sc data
+		- [ ] Read through [R Packages (2e) - 8 Data](https://r-pkgs.org/data.html)
+		- [ ] Choose variable names (e.g. `data` vs. `data_sc` vs. `data_blocks_sc`)
+		- [ ] Rda vs Rds
 		- [ ] TENxPBMCData
 			- [x] Read it in
 			- [ ] Convert to Seurat
 			- [ ] Check the "Logcounts not available for CITEseq" issue
 			- [ ] Deal with `TENxPBMCData` package (add to DESCRIPTION or comment out)
-		- [ ] 10x Genomics
+		- [x] 10x Genomics
+			- [x] Show how to download and extract the data via bash from 10x
+			- [x] Load in the needed files
 		- [ ] Repository
-			- [ ] Pull the data using `piggyback`
+			- [x] Pull the data using `piggyback`
+			- [ ] Load in the data with `data(data_blocks_sc)` like `data(NCI60)`?
 			- [ ] Find a way to auto-update the tag option so it's the latest version
 		- [ ] Seurat
+			- [ ] Show how to convert the data to Seurat form
+			- [ ] Save and load the Seurat objects?
 		- [ ] Other
 			- [ ] Explain what the format needs to be for MCIA to work
-	- [ ] Fix code chunk evaluation and dependencies
+	- [x] Fix code chunk evaluation and dependencies
 	- [ ] Test how long it takes the decomposition to run
 	- [ ] Finish annotating the GEX data
 	- [ ] Apply the annotations to Anna's Global Factor Plot
