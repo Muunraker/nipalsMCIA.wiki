@@ -26,20 +26,33 @@ Anna
 - [ ] Add additional description to Vignette 3
 
 Edel
-- [ ] Test out the inclusion of single-cell data (from various sources)
-- [ ] Show how to pull and process sc data
-  - [ ] TENxPBMCData
-  - [ ] 10x Genomics
-  - [ ] Seurat
-  - [ ] Other
-- [ ] Check the "Logcounts not available for CITEseq" issue
-- [ ] Finish annotating the GEX data
-- [ ] Apply the annotations to Anna's Global Factor Plot
-- [ ] Double check get_colors
+- [ ] Single cell
+  - [ ] Test out the inclusion of single-cell data (from various sources)
+    - [ ] Check the data sizes
+  - [ ] Show how to pull and process sc data
+    - [ ] TENxPBMCData
+    - [ ] 10x Genomics
+    - [ ] Seurat
+    - [ ] Other
+  - [ ] Check the "Logcounts not available for CITEseq" issue
+  - [ ] Fix code chunk evaluation and dependencies
+  - [ ] Test how long it takes the decomposition to run
+  - [ ] Finish annotating the GEX data
+  - [ ] Apply the annotations to Anna's Global Factor Plot
+- [ ] Double check `get_colors`
+  - [ ] Switch to using `setNames`?
+- [ ] Try making a release notes file
+  - [ ] Link to an explanation of versioning in the wiki
 
 All
 - [ ] Discuss having unit tests
 - [ ] Ask lab members to test out the package
+- [ ] Standardize the code
+  - [ ] `<-` instead of `=`
+  - [ ] " instead of '
+  - [ ] Proper file paths e.g. with `file.path` or `here::here()`
+  - [ ] Named code chunks
+  - [ ] Formatting e.g. spaces around `=`
 - [ ] Update the `inst/CITATION` file
 - [ ] Update the NEWS file
 - [ ] Convert package to Bioconductor format (Notes in Development Notes page)
