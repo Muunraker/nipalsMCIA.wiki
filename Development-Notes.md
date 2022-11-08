@@ -9,9 +9,10 @@ During your everyday changes to the package, you will have to deal with the foll
    library(roxygen2)
    roxygenize()
   ```
-6) To test in the vignette, you have one of two options:
+6) To test in the vignette, you have one of several options:
   - A) Run `devtools::load_all()` within the vignette
   - B) Re-install the package using `devtools::install()`
+  - C) Run `devtools::build_rmd()` to build the file
 
 <!--7) Run `devtools::build_vignettes()` to rebuild the vignettes
 7) Run `bioc check` / `r build check` and report errors-->
@@ -22,7 +23,7 @@ During your everyday changes to the package, you will have to deal with the foll
 [Managing releases in a repository - GitHub Docs](https://docs.github.com/en/repositories/releasing-projects-on-github/managing-releases-in-a-repository)
 
 
-# Upload and Downloading Large Files to Github
+# Uploading and Downloading Large Files to/from GitHub
 This has always been really tricky but luckily R has our (piggy)backs with `piggyback` https://docs.ropensci.org/piggyback/articles/intro.html. Here are the instructions to download data from the repository: 
 
 **Install piggyback**
@@ -69,10 +70,7 @@ For more information, especially on uploading multiple files at the same time, c
 # Uploading to Bioconductor  
 Although it is thoroughly covered here: https://bioconductor.org/developers/package-guidelines/, I just want to understand things we may be missing ourselves. 
 - Code & Steps to Check our Build:
-  - Our package must successfully complete R CMD build and R CMD check without ERRORs or WARNINGs, but it must also pass a bunch of other requirements 
-    intended to make sure that your code is well documented and that it will integrate well into the rest of the project. These other requirements are
-    checked using `BiocCheck`. Note: You must run `R CMD check` first. Pasting the code below for convenience, everything must be run from within the
-    root nipalsMCIA directory. 
+  - Our package must successfully complete R CMD build and R CMD check without ERRORs or WARNINGs, but it must also pass a bunch of other requirements intended to make sure that your code is well documented and that it will integrate well into the rest of the project. These other requirements are checked using `BiocCheck`. Note: You must run `R CMD check` first. Pasting the code below for convenience, everything must be run from within the root nipalsMCIA directory. 
    
     **Run within the console or R session**
     ```

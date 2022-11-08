@@ -39,25 +39,52 @@ Edel
   - [ ] Test how long it takes the decomposition to run
   - [ ] Finish annotating the GEX data
   - [ ] Apply the annotations to Anna's Global Factor Plot
+- [ ] Include personal code chunk for loading/installing packages?
+	```
+	# list (and install if needed) CRAN packages
+	packages <- c("")
+	new_pkg <- packages[!(packages %in% installed.packages())]
+	if (length(new_pkg)) {install.packages(new_pkg)}
+	
+	# list (and install if needed) Bioconductor packages
+	packages_additional <- c()
+	new_pkg_additional <- packages_additional[!(packages_additional %in% installed.packages())]
+	if (length(new_pkg_additional)) {BiocManager::install(new_pkg_additional)}
+	
+	# load packages
+	packages <- sort(append(packages, packages_additional)) # so the list of versions will be in order
+	for (n in seq_along(packages)) {
+	  suppressPackageStartupMessages(library(packages[n], character.only = TRUE))
+	  cat(paste0(packages[n], ": ", packageVersion(packages[n]), "\n")) # print simplified package versions
+	}
+	```
 - [ ] Double check `get_colors`
   - [ ] Switch to using `setNames`?
 - [ ] Try making a release notes file
-  - [ ] Link to an explanation of versioning in the wiki
+  - [x] Link to an explanation of versioning in the wiki
 
 All
+- [ ] Merge code-development into master?
 - [ ] Discuss having unit tests
 - [ ] Ask lab members to test out the package
-- [ ] Standardize the code
+- [ ] Make sure all comments are cleaned up
+	- [ ] "## Should make into a function" in vignette 1
+- [ ] Thoroughly implement R Code and Best Practices
   - [ ] `<-` instead of `=`
   - [ ] " instead of '
   - [ ] Proper file paths e.g. with `file.path` or `here::here()`
   - [ ] Named code chunks
-  - [ ] Formatting e.g. spaces around `=`
+  - [ ] Code formatting e.g. spaces around `=`
+  - [ ] Ensure parameter names are consistent across functions
+  - [ ] Text formatting
+  - [ ] Specify which packages are being used with `::`
+  - [ ] Check for typos
 - [ ] Update the `inst/CITATION` file
 - [ ] Update the NEWS file
+- [ ] Update the README
+- [ ] Update DESCRIPTION
+- [ ] Add a description to the GitHub page
 - [ ] Convert package to Bioconductor format (Notes in Development Notes page)
-  - [ ] Thoroughly implement R Code and Best Practices
-  - [ ] Ensure parameter names are consistent across functions
   - [ ] Submit a git issue to https://github.com/Bioconductor/Contributions
 - [ ] Write bioinformatics note
 - [ ] Make a logo
