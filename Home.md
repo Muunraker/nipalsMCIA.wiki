@@ -27,22 +27,29 @@ Anna
 
 Edel
 - [ ] Single cell
-  - [ ] Test out the inclusion of single-cell data (from various sources)
-    - [ ] Check the data sizes
-  - [ ] Show how to pull and process sc data
-    - [ ] TENxPBMCData
-    - [ ] 10x Genomics
-    - [ ] Seurat
-    - [ ] Other
-  - [ ] Check the "Logcounts not available for CITEseq" issue
-  - [ ] Fix code chunk evaluation and dependencies
-  - [ ] Test how long it takes the decomposition to run
-  - [ ] Finish annotating the GEX data
-  - [ ] Apply the annotations to Anna's Global Factor Plot
+	- [ ] Test out the inclusion of single-cell data (from various sources)
+		- [ ] Check the data sizes
+	- [ ] Show how to pull and process sc data
+		- [ ] TENxPBMCData
+			- [x] Read it in
+			- [ ] Convert to Seurat
+			- [ ] Check the "Logcounts not available for CITEseq" issue
+			- [ ] Deal with `TENxPBMCData` package (add to DESCRIPTION or comment out)
+		- [ ] 10x Genomics
+		- [ ] Repository
+			- [ ] Pull the data using `piggyback`
+			- [ ] Find a way to auto-update the tag option so it's the latest version
+		- [ ] Seurat
+		- [ ] Other
+			- [ ] Explain what the format needs to be for MCIA to work
+	- [ ] Fix code chunk evaluation and dependencies
+	- [ ] Test how long it takes the decomposition to run
+	- [ ] Finish annotating the GEX data
+	- [ ] Apply the annotations to Anna's Global Factor Plot
 - [ ] Include personal code chunk for loading/installing packages?
 	```
 	# list (and install if needed) CRAN packages
-	packages <- c("")
+	packages <- c()
 	new_pkg <- packages[!(packages %in% installed.packages())]
 	if (length(new_pkg)) {install.packages(new_pkg)}
 	
