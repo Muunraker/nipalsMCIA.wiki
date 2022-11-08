@@ -16,6 +16,12 @@ During your everyday changes to the package, you will have to deal with the foll
 <!--7) Run `devtools::build_vignettes()` to rebuild the vignettes
 7) Run `bioc check` / `r build check` and report errors-->
 
+
+# Releases
+
+[Managing releases in a repository - GitHub Docs](https://docs.github.com/en/repositories/releasing-projects-on-github/managing-releases-in-a-repository)
+
+
 # Upload and Downloading Large Files to Github
 This has always been really tricky but luckily R has our (piggy)backs with `piggyback` https://docs.ropensci.org/piggyback/articles/intro.html. Here are the instructions to download data from the repository: 
 
@@ -25,20 +31,26 @@ install.packages("piggyback")
 ```
 
 **Download the single-cell data into the data folder**  
-You must specify a release/tag, as of right now we are on release/tag v0.0.1 and you can see more about his release over at: https://github.com/Muunraker/nipalsMCIA/releases/tag/v0.0.1
+You must specify a release/tag, as of right now we are on release/tag v0.0.1 and you can see more about this release over at: https://github.com/Muunraker/nipalsMCIA/releases/tag/v0.0.1
 ```
 library(piggyback)
-pb_download("data_blocks_sc.Rda", 
-          repo = "Muunraker/nipalsMCIA", 
-          tag = "v0.0.1", 
-          dest = 'data')
+
+# run this command without file to pull all of the data
+pb_download(file = "data_blocks_sc.Rda", 
+            repo = "Muunraker/nipalsMCIA", 
+            tag = "v0.0.1", 
+            dest = 'data')
 ```
 
 **How to upload data in the first place**  
-Start by creating a Github token (keep it secret) and you can click on the link below to create it (or use one you have previously made).
+Start by creating a GitHub token (keep it secret) and you can click on the link below to create it (or use one you have previously made).
 When creating this specific token you can use the default settings. The following link sets up the basic settings for use with piggyback: https://github.com/settings/tokens/new?scopes=repo,gist&description=R:GITHUB_PAT
 ```
+# default
 Sys.setenv(GITHUB_PAT="<copy/paste token here>")
+
+# recommended (https://usethis.r-lib.org/articles/git-credentials.html#practical-instructions)
+gitcreds::gitcreds_set()
 
 library(piggyback)
 
@@ -46,7 +58,7 @@ library(piggyback)
 pb_new_release("Muunraker/nipalsMCIA", "v0.0.1")
 
 # upload the data
-pb_upload("data/data_blocks_sc.Rda", 
+pb_upload(file = "data/data_blocks_sc.Rda", 
           repo = "Muunraker/nipalsMCIA", 
           tag = "v0.0.1")
 ```
@@ -93,4 +105,3 @@ Although it is thoroughly covered here: https://bioconductor.org/developers/pack
   - Bioconductor Packages: Development, Maintenance, and Peer Review - https://contributions.bioconductor.org/package-maintenance.html#package-maintenance
   - Querying Web Resources - Helpful when you absolutely need to use online data - https://contributions.bioconductor.org/querying-web-resources.html
   - Caching of files might be important in particular cases - BiocFileCache - https://bioconductor.org/packages/release/bioc/html/BiocFileCache.html
-
