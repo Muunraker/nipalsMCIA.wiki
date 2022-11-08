@@ -25,6 +25,18 @@ Max & Anna
 Anna
 - [ ] Add additional description to Vignette 3
 
+Edel
+- [ ] Test out the inclusion of single-cell data (from various sources)
+- [ ] Show how to pull and process sc data
+  - [ ] TENxPBMCData
+  - [ ] 10x Genomics
+  - [ ] Seurat
+  - [ ] Other
+- [ ] Check the "Logcounts not available for CITEseq" issue
+- [ ] Finish annotating the GEX data
+- [ ] Apply the annotations to Anna's Global Factor Plot
+- [ ] Double check get_colors
+
 All
 - [ ] Discuss having unit tests
 - [ ] Ask lab members to test out the package
