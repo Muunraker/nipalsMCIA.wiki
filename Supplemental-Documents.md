@@ -1,5 +1,5 @@
 Studying MCIA and Related Methods with Overleaf  
-Collaborators: https://www.overleaf.com/project/636aba5feb7b1c5301161d6e
+Collaborators: https://www.overleaf.com/project/636aba5feb7b1c5301161d6e  
 View only: https://www.overleaf.com/read/rqyfbsrxmfxc
 
 Brainstorming the Pipeline Vignette within Whimsical  
