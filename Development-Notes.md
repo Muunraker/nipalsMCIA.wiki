@@ -82,6 +82,8 @@ Although it is thoroughly covered here: https://bioconductor.org/developers/pack
     # R session version
     devtools::check()
     ```
+   
+    _Note: For a full list of what `R CMD check` does, check out: https://r-pkgs.org/check.html#introduction_
 
     **Run within R**
     Note: using capture.output to save the output to file
