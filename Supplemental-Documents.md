@@ -1,8 +1,12 @@
-**Studying MCIA and Related Methods with Overleaf**  
+## Overleaf
+**Studying MCIA and Related Methods with Overleaf**
+
 Collaborators: https://www.overleaf.com/project/636aba5feb7b1c5301161d6e  
 View only: https://www.overleaf.com/read/rqyfbsrxmfxc
 
-**Brainstorming the Pipeline Vignette within Whimsical**  
+## Flowchart
+**Brainstorming the Pipeline Vignette within Whimsical**
+
 Comment only: https://whimsical.com/mcia-pipeline-vignette-prototype-M2rjHm2X9XBtA2GFK4xgxc
 
 

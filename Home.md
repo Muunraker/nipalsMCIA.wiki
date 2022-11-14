@@ -1,4 +1,4 @@
-Welcome to the nipalsMCIA wiki! On this page, we have the current list tasks. Please visit [Development Instructions](Development-Notes.md) for code that is important for development of our package and [Supplemental-Documents](Supplemental-Documents.md) for additional documents.
+Welcome to the nipalsMCIA wiki! On this page, we have the current list tasks. Please visit [Development Instructions](wiki/Development-Notes.md) for code that is important for development of our package and [Supplemental Documents](wiki/Supplemental-Documents.md) for additional documents.
 
 ## Task List
 
