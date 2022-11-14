@@ -59,6 +59,7 @@ Welcome to the [nipalsMCIA](https://github.com/Muunraker/nipalsMCIA) wiki! On th
 		- [ ] Save and load in the objects properly here?
 	- [ ] MCIA
 		- [ ] Test how long it takes the decomposition to run
+		- [ ] **Get an initial pass of the decomposition running and generate some preliminary plots**
 		- [ ] Apply the annotations to Anna's Global Factor Plot
 	- [ ] Include personal code chunk for loading/installing packages?
 	- [ ] Name all of the code chunks
@@ -84,6 +85,7 @@ Welcome to the [nipalsMCIA](https://github.com/Muunraker/nipalsMCIA) wiki! On th
   - [ ] Text formatting
   - [ ] Specify which packages are being used with `::`
   - [ ] Check for typos
+  - [x] Run lintr on everything
 - [ ] Update the `inst/CITATION` file
 - [ ] Update the NEWS file
 - [ ] Update the README
