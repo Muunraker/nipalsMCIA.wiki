@@ -4,7 +4,7 @@ Welcome to the [nipalsMCIA](https://github.com/Muunraker/nipalsMCIA) wiki! On th
 
 ### Joaquin
 - [ ] Finish the Bioinformatics Tutorial
-- [ ] Explain custom colors
+- [x] Explain custom colors
 - [x] @Edel Upload single-cell data
 - [x] Stitch together vignette 1
 - [x] Fix coloring
