@@ -74,16 +74,16 @@ Welcome to the [nipalsMCIA](https://github.com/Muunraker/nipalsMCIA) wiki! On th
 - [ ] Discuss having unit tests
 - [ ] Ask lab members to test out the package
 - [ ] Make sure all comments are cleaned up
-	- [ ] "## Should make into a function" in vignette 1
+	- [x] "## Should make into a function" in vignette 1
 - [ ] Thoroughly implement R Code and Best Practices
-  - [ ] `<-` instead of `=`
-  - [ ] " instead of '
+  - [x] `<-` instead of `=`
+  - [x] " instead of '
   - [ ] Proper file paths e.g. with `file.path` or `here::here()`
   - [ ] Named code chunks
-  - [ ] Code formatting e.g. spaces around `=`
+  - [x] Code formatting e.g. spaces around `=`
   - [ ] Ensure parameter names are consistent across functions
   - [ ] Text formatting
-  - [ ] Specify which packages are being used with `::`
+  - [x] Specify which packages are being used with `::`
   - [ ] Check for typos
   - [x] Run lintr on everything
 - [ ] Update the `inst/CITATION` file
