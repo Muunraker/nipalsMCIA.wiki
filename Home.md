@@ -22,12 +22,13 @@ Welcome to the [nipalsMCIA](https://github.com/Muunraker/nipalsMCIA) wiki! On th
 
 ### Anna
 - [ ] Add additional description to Vignette 3
+- [ ] Add email to DESCRIPTION (in the list of authors)
 
 ### Edel
 - [ ] Single cell vignette
-	- [ ] Test out the inclusion of single-cell data (from various sources)
+	- [ ] Data
+		- [x] Test out the inclusion of single-cell data (from various sources)
 		- [ ] Check the data sizes
-	- [ ] Show how to pull and process sc data
 		- [ ] Read through [R Packages (2e) - 8 Data](https://r-pkgs.org/data.html)
 		- [ ] Choose variable names (e.g. `data` vs. `data_sc` vs. `data_blocks_sc`)
 		- [ ] Rda vs Rds objects
@@ -50,9 +51,14 @@ Welcome to the [nipalsMCIA](https://github.com/Muunraker/nipalsMCIA) wiki! On th
 		- [ ] Other
 			- [ ] Explain what the data format needs to be for MCIA to work
 		- [ ] Save the metadata as well
-	- [x] Fix code chunk evaluation and dependencies
+		- [ ] Make sure that it is in the proper format for MCIA
+	- [ ] Code chunks and the notebook
+		- [ ] Fix code chunk evaluation and dependencies
 		- [x] Add `eval = TRUE` (for now) to chunks that are under active development/testing
-	- [ ] Remove `eval = FALSE` from the top and `eval = TRUE` from individual chunks once everything works properly
+		- [ ] Remove `eval = FALSE` from the top and `eval = TRUE` from individual chunks once everything works properly
+		- [ ] Include personal code chunk for loading/installing packages?
+		- [ ] Name all of the code chunks
+		- [ ] Experiment with other notebook options (e.g. like with the table of contents)
 	- [ ] Single cell analysis with Seurat
 		- [ ] Set the right dimensions for all of the figures
 		- [ ] Finish annotating the GEX data
@@ -61,9 +67,6 @@ Welcome to the [nipalsMCIA](https://github.com/Muunraker/nipalsMCIA) wiki! On th
 		- [ ] Test how long it takes the decomposition to run
 		- [ ] **Get an initial pass of the decomposition running and generate some preliminary plots**
 		- [ ] Apply the annotations to Anna's Global Factor Plot
-	- [ ] Include personal code chunk for loading/installing packages?
-	- [ ] Name all of the code chunks
-	- [ ] Experiment with other notebook options
 - [ ] Double check `get_colors`
   - [ ] Switch to using `setNames`?
 - [ ] Try making a release notes file
@@ -75,6 +78,7 @@ Welcome to the [nipalsMCIA](https://github.com/Muunraker/nipalsMCIA) wiki! On th
 - [ ] Ask lab members to test out the package
 - [ ] Make sure all comments are cleaned up
 	- [x] "## Should make into a function" in vignette 1
+	- [ ] \<!-- Temporarily comment out pathway analysis -->
 - [ ] Thoroughly implement R Code and Best Practices
   - [x] `<-` instead of `=`
   - [x] " instead of '
@@ -91,9 +95,11 @@ Welcome to the [nipalsMCIA](https://github.com/Muunraker/nipalsMCIA) wiki! On th
 - [ ] Update the README
 - [ ] Update DESCRIPTION
 - [ ] Add a description to the GitHub page
+	- [ ] Generate a GitHub pages website from the vignettes?
 - [ ] Convert package to Bioconductor format (Notes in Development Notes page)
   - [ ] Submit a git issue to https://github.com/Bioconductor/Contributions
 - [ ] Write bioinformatics note
+  - [ ] Include how we show how to deal with single cell data
 - [ ] Make a logo
 - [x] Change metadata_NCI60 to dataframe format 
 
