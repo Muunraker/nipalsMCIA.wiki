@@ -73,12 +73,16 @@ Welcome to the [nipalsMCIA](https://github.com/Muunraker/nipalsMCIA) wiki! On th
 			- [x] `preproc_method = "none"`
 			- [x] `preproc_method = "colprofile"``
 		- [x] **Generate some preliminary plots**
+		- [ ] Try increasing the tolerance e.g. to `tol = 1e-9` instead
 		- [ ] Apply the annotations to Anna's Global Factor Plot
 		- [ ] Test how long it takes the decomposition to run
+		- [ ] Have everyone else (@Anna, @Max and @Joaquin) try to run it as well
 - [ ] Double check `get_colors`
   - [ ] Switch to using `setNames`?
 - [ ] Try making a release notes file
   - [x] Link to an explanation of versioning in the wiki
+- [ ] Reorganize the vignette to make more sense
+- [ ] Make a workflow diagram?
 
 ### All
 - [ ] Merge code-development into master?
