@@ -26,12 +26,15 @@ Welcome to the [nipalsMCIA](https://github.com/Muunraker/nipalsMCIA) wiki! On th
 
 ### Edel
 - [ ] Single cell vignette
-	- [ ] Data
+	- [ ] Data Overview
 		- [x] Test out the inclusion of single-cell data (from various sources)
 		- [ ] Check the data sizes
 		- [ ] Read through [R Packages (2e) - 8 Data](https://r-pkgs.org/data.html)
 		- [ ] Choose variable names (e.g. `data` vs. `data_sc` vs. `data_blocks_sc`)
 		- [ ] Rda vs Rds objects
+			- [ ] Error when running 'Check': _Please use e.g. ‘inst/extdata’ for non-R data files_
+		- [ ] Save the metadata as well
+	- [ ] Data Specifics
 		- [ ] TENxPBMCData
 			- [x] Read it in
 			- [ ] Convert to Seurat from SingleCellExperiment
@@ -43,17 +46,19 @@ Welcome to the [nipalsMCIA](https://github.com/Muunraker/nipalsMCIA) wiki! On th
 		- [ ] Repository
 			- [x] Pull the data using `piggyback`
 			- [ ] Find a way to auto-update the tag option so it's the latest version
-			- [ ] Load in the data successfully with `load()`
-			- [ ] Load in the data with `data(data_blocks_sc)` like `data(NCI60)`?
+			- [x] Load in the data successfully with `load()`
+			- [x] Use `file.path` (or something similar) throughout
 		- [ ] Seurat
 			- [ ] Show how to convert the data to Seurat form
 			- [ ] Save and load the Seurat objects?
-		- [ ] Other
+		- [ ] For MCIA
+			- [ ] Show how the _data_blocks_sc.RDA_ file was created
 			- [ ] Explain what the data format needs to be for MCIA to work
-		- [ ] Save the metadata as well
-		- [ ] Make sure that it is in the proper format for MCIA
+			- [ ] Make sure that it is in the proper format for MCIA
+				- [ ] Add in the "use of a suffix at the end of each variable name"
+				- [ ] Transpose the rows and columns?
 	- [ ] Code chunks and the notebook
-		- [ ] Fix code chunk evaluation and dependencies
+		- [x] Fix code chunk evaluation and dependencies
 		- [x] Add `eval = TRUE` (for now) to chunks that are under active development/testing
 		- [ ] Remove `eval = FALSE` from the top and `eval = TRUE` from individual chunks once everything works properly
 		- [ ] Include personal code chunk for loading/installing packages?
@@ -76,6 +81,7 @@ Welcome to the [nipalsMCIA](https://github.com/Muunraker/nipalsMCIA) wiki! On th
 - [ ] Merge code-development into master?
 - [ ] Discuss having unit tests
 - [ ] Ask lab members to test out the package
+- [ ] Check for consistent language across the vignettes
 - [ ] Make sure all comments are cleaned up
 	- [x] "## Should make into a function" in vignette 1
 	- [ ] \<!-- Temporarily comment out pathway analysis -->
@@ -83,7 +89,7 @@ Welcome to the [nipalsMCIA](https://github.com/Muunraker/nipalsMCIA) wiki! On th
   - [x] `<-` instead of `=`
   - [x] " instead of '
   - [ ] Proper file paths e.g. with `file.path` or `here::here()`
-  - [ ] Named code chunks
+  - [ ] Named code chunks (make sure to use - instead of spaces)
   - [x] Code formatting e.g. spaces around `=`
   - [ ] Ensure parameter names are consistent across functions
   - [ ] Text formatting
@@ -94,6 +100,7 @@ Welcome to the [nipalsMCIA](https://github.com/Muunraker/nipalsMCIA) wiki! On th
 - [ ] Update the NEWS file
 - [ ] Update the README
 - [ ] Update DESCRIPTION
+	- [ ] Include `rmdformats`?
 - [ ] Add a description to the GitHub page
 	- [ ] Generate a GitHub pages website from the vignettes?
 - [ ] Convert package to Bioconductor format (Notes in Development Notes page)
