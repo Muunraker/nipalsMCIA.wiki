@@ -56,7 +56,7 @@ Welcome to the [nipalsMCIA](https://github.com/Muunraker/nipalsMCIA) wiki! On th
 			- [ ] Explain what the data format needs to be for MCIA to work
 			- [ ] Make sure that it is in the proper format for MCIA
 				- [ ] Add in the "use of a suffix at the end of each variable name"
-				- [ ] Transpose the rows and columns?
+				- [x] Transpose the rows and columns?
 	- [ ] Code chunks and the notebook
 		- [x] Fix code chunk evaluation and dependencies
 		- [x] Add `eval = TRUE` (for now) to chunks that are under active development/testing
@@ -69,9 +69,12 @@ Welcome to the [nipalsMCIA](https://github.com/Muunraker/nipalsMCIA) wiki! On th
 		- [ ] Finish annotating the GEX data
 		- [ ] Save and load in the objects properly here?
 	- [ ] MCIA
-		- [ ] Test how long it takes the decomposition to run
-		- [ ] **Get an initial pass of the decomposition running and generate some preliminary plots**
+		- [x] **Get an initial pass of the decomposition running**
+			- [x] `preproc_method = "none"`
+			- [x] `preproc_method = "colprofile"``
+		- [x] **Generate some preliminary plots**
 		- [ ] Apply the annotations to Anna's Global Factor Plot
+		- [ ] Test how long it takes the decomposition to run
 - [ ] Double check `get_colors`
   - [ ] Switch to using `setNames`?
 - [ ] Try making a release notes file
@@ -96,6 +99,7 @@ Welcome to the [nipalsMCIA](https://github.com/Muunraker/nipalsMCIA) wiki! On th
   - [x] Specify which packages are being used with `::`
   - [ ] Check for typos
   - [x] Run lintr on everything
+  - [ ] Make sure all of the figures have pre-set dimensions
 - [ ] Update the `inst/CITATION` file
 - [ ] Update the NEWS file
 - [ ] Update the README
