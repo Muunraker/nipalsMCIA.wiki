@@ -33,11 +33,12 @@ Welcome to the [nipalsMCIA](https://github.com/Muunraker/nipalsMCIA) wiki! On th
 		- [ ] Choose variable names (e.g. `data` vs. `data_sc` vs. `data_blocks_sc`)
 		- [ ] Rda vs Rds objects
 			- [ ] Error when running 'Check': _Please use e.g. ‘inst/extdata’ for non-R data files_
-		- [ ] Save the metadata as well
+			- [ ] Try saving multiple objects into a Rda file
+		- [ ] Save the metadata as well?
 	- [ ] Data Specifics
 		- [ ] TENxPBMCData
 			- [x] Read it in
-			- [ ] Convert to Seurat from SingleCellExperiment
+			- [ ] Properly convert to Seurat from SingleCellExperiment
 			- [ ] Check the "Logcounts not available for CITEseq" issue
 			- [ ] Deal with `TENxPBMCData` package (add to DESCRIPTION or comment out)
 		- [x] 10x Genomics
@@ -60,10 +61,11 @@ Welcome to the [nipalsMCIA](https://github.com/Muunraker/nipalsMCIA) wiki! On th
 	- [ ] Code chunks and the notebook
 		- [x] Fix code chunk evaluation and dependencies
 		- [x] Add `eval = TRUE` (for now) to chunks that are under active development/testing
-		- [ ] Remove `eval = FALSE` from the top and `eval = TRUE` from individual chunks once everything works properly
+		- [ ] Remove `eval = FALSE` from individual chunks once everything works properly
 		- [ ] Include personal code chunk for loading/installing packages?
 		- [ ] Name all of the code chunks
 		- [ ] Experiment with other notebook options (e.g. like with the table of contents)
+		- [ ] Remove `library(tidyverse)` (and rewrite associated code) or include it in the package
 	- [ ] Single cell analysis with Seurat
 		- [ ] Set the right dimensions for all of the figures
 		- [ ] Finish annotating the GEX data
@@ -73,16 +75,18 @@ Welcome to the [nipalsMCIA](https://github.com/Muunraker/nipalsMCIA) wiki! On th
 			- [x] `preproc_method = "none"`
 			- [x] `preproc_method = "colprofile"``
 		- [x] **Generate some preliminary plots**
-		- [ ] Try increasing the tolerance e.g. to `tol = 1e-9` instead
-		- [ ] Apply the annotations to Anna's Global Factor Plot
-		- [ ] Test how long it takes the decomposition to run
+		- [x] Run with metadata
+		- [x] Try increasing the tolerance e.g. to `tol = 1e-9` instead
+		- [x] Apply the annotations to Anna's Global Factor Plot
+		- [x] Test how long it takes the decomposition to run
 		- [ ] Have everyone else (@Anna, @Max and @Joaquin) try to run it as well
+	- [ ] Reorganize the vignette to make more sense
+	- [ ] Make a workflow diagram
+		- [ ] Start it ()"MCIA Vignette 2")
 - [ ] Double check `get_colors`
   - [ ] Switch to using `setNames`?
 - [ ] Try making a release notes file
   - [x] Link to an explanation of versioning in the wiki
-- [ ] Reorganize the vignette to make more sense
-- [ ] Make a workflow diagram?
 
 ### All
 - [ ] Merge code-development into master?
@@ -104,6 +108,7 @@ Welcome to the [nipalsMCIA](https://github.com/Muunraker/nipalsMCIA) wiki! On th
   - [ ] Check for typos
   - [x] Run lintr on everything
   - [ ] Make sure all of the figures have pre-set dimensions
+  - [ ] Reorganize functions calls to have the arguments in the same order as in the documentation
 - [ ] Update the `inst/CITATION` file
 - [ ] Update the NEWS file
 - [ ] Update the README
