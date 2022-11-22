@@ -73,20 +73,22 @@ Welcome to the [nipalsMCIA](https://github.com/Muunraker/nipalsMCIA) wiki! On th
 	- [ ] MCIA
 		- [x] **Get an initial pass of the decomposition running**
 			- [x] `preproc_method = "none"`
-			- [x] `preproc_method = "colprofile"``
+			- [x] `preproc_method = "colprofile"`
 		- [x] **Generate some preliminary plots**
 		- [x] Run with metadata
 		- [x] Try increasing the tolerance e.g. to `tol = 1e-9` instead
 		- [x] Apply the annotations to Anna's Global Factor Plot
 		- [x] Test how long it takes the decomposition to run
+		- [ ] "block-level embedding of the mrna alone **does** give clusters, which we should expect.  We don't currently have an option to just plot one or another block, but it may be worth exploring."
 		- [ ] Have everyone else (@Anna, @Max and @Joaquin) try to run it as well
 	- [ ] Reorganize the vignette to make more sense
 	- [ ] Make a workflow diagram
-		- [ ] Start it ()"MCIA Vignette 2")
+		- [x] Start it ("MCIA Vignette 2")
 - [ ] Double check `get_colors`
   - [ ] Switch to using `setNames`?
 - [ ] Try making a release notes file
   - [x] Link to an explanation of versioning in the wiki
+- [ ] Experiment with where the legend plots?
 
 ### All
 - [ ] Merge code-development into master?
