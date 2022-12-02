@@ -13,12 +13,14 @@ Welcome to the [nipalsMCIA](https://github.com/Muunraker/nipalsMCIA) wiki! On th
 
 ### Max & Anna
 - [ ] Finish the Math tutorial
-- [ ] Make sure eigenvalues add up to one
-- [ ] Normalize eigenvalues by contribution to variance (block level processing)
-- [ ] Add different types of block-level preprocessing (Main included in \<paper> - divide by the number of columns, etc)
+- [x] Make sure eigenvalues add up to one
+- [x] Normalize eigenvalues by contribution to variance (block level processing)
+- [x] Add different types of block-level preprocessing (Main included in \<paper> - divide by the number of columns, etc)
 - [ ] @Max - Take another pass at math of vignette 1
-- [ ] Change block normalizing to variance not standard deviation (?) - Currently dividing by the stdev [sqrt(total variance)]
+- [x] Change block normalizing to variance not standard deviation (?) - Currently dividing by the stdev [sqrt(total variance)]
 - [ ] Largest eigenvalue from result of NIPALS? - reduce the number of calculations by removing svds and using \<Max description> - speedup
+- [ ] Fix block variance calculation for all preprocessing methods
+- [ ] Modify get_TV() to remove centering (assume all matrices are centered) 
 
 ### Anna
 - [ ] Add additional description to Vignette 3
