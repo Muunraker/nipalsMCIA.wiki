@@ -36,12 +36,17 @@ Welcome to the [nipalsMCIA](https://github.com/Muunraker/nipalsMCIA) wiki! On th
 		- [ ] Rda vs Rds objects
 			- [ ] Error when running 'Check': _Please use e.g. ‘inst/extdata’ for non-R data files_
 			- [ ] Try saving multiple objects into a Rda file
+			- [ ] Fix the piggyback upload
 		- [ ] Save the metadata as well?
+		- [ ] Consider using a different dataset with more distinct cell types
+			- [ ] Test the [Stoeckius data](https://www.bioconductor.org/packages/release/data/experiment/vignettes/SingleCellMultiModal/inst/doc/CITEseq.html#3_CITE-seq_dataset)
 	- [ ] Data Specifics
 		- [ ] TENxPBMCData
 			- [x] Read it in
 			- [ ] Properly convert to Seurat from SingleCellExperiment
-			- [ ] Check the "Logcounts not available for CITEseq" issue
+				- [x] Check the "Logcounts not available for CITEseq" issue
+				- [ ] Deal with DelayedAssay format which is stopping the conversion
+			- [ ] Show how to read in 10x data using [DropletUtils](https://bioconductor.org/packages/3.16/data/experiment/vignettes/DropletTestFiles/inst/doc/motivation.html)?
 			- [ ] Deal with `TENxPBMCData` package (add to DESCRIPTION or comment out)
 		- [x] 10x Genomics
 			- [x] Show how to download and extract the data via bash from 10x
@@ -52,7 +57,7 @@ Welcome to the [nipalsMCIA](https://github.com/Muunraker/nipalsMCIA) wiki! On th
 			- [x] Load in the data successfully with `load()`
 			- [x] Use `file.path` (or something similar) throughout
 		- [ ] Seurat
-			- [ ] Show how to convert the data to Seurat form
+			- [x] Show how to convert the data to Seurat form
 			- [ ] Save and load the Seurat objects?
 		- [ ] For MCIA
 			- [ ] Show how the _data_blocks_sc.RDA_ file was created
@@ -71,6 +76,7 @@ Welcome to the [nipalsMCIA](https://github.com/Muunraker/nipalsMCIA) wiki! On th
 	- [ ] Single cell analysis with Seurat
 		- [ ] Set the right dimensions for all of the figures
 		- [ ] Finish annotating the GEX data
+		- [x] Include the ADT in the dot plot
 		- [ ] Save and load in the objects properly here?
 	- [ ] MCIA
 		- [x] **Get an initial pass of the decomposition running**
@@ -81,16 +87,22 @@ Welcome to the [nipalsMCIA](https://github.com/Muunraker/nipalsMCIA) wiki! On th
 		- [x] Try increasing the tolerance e.g. to `tol = 1e-9` instead
 		- [x] Apply the annotations to Anna's Global Factor Plot
 		- [x] Test how long it takes the decomposition to run
+		- [x] Save the proper object (4193 rows instead of 5247 rows)
+		- [ ] Rerun with the proper object
+			- [ ] Check the order of the cells
+			- [ ] Make sure the metadata is all one-to-one with the data
 		- [ ] "block-level embedding of the mrna alone **does** give clusters, which we should expect.  We don't currently have an option to just plot one or another block, but it may be worth exploring."
+		- [ ] Check why the ADT data is being so heavily weighted (`block_weights_heatmap`)
 		- [ ] Have everyone else (@Anna, @Max and @Joaquin) try to run it as well
 	- [ ] Reorganize the vignette to make more sense
 	- [ ] Make a workflow diagram
 		- [x] Start it ("MCIA Vignette 2")
+		- [ ] Include it in the vignette
 - [ ] Double check `get_colors`
   - [ ] Switch to using `setNames`?
 - [ ] Try making a release notes file
   - [x] Link to an explanation of versioning in the wiki
-- [ ] Experiment with where the legend plots?
+- [ ] Experiment with where the legend plots in the figures?
 
 ### All
 - [ ] Merge code-development into master?
