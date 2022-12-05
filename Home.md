@@ -28,6 +28,26 @@ Welcome to the [nipalsMCIA](https://github.com/Muunraker/nipalsMCIA) wiki! On th
 
 ### Edel
 - [ ] Single cell vignette
+	- [ ] General vignette
+		- [x] Add an introduction section
+			- [ ] Explain how it connects to vignette 1
+		- [ ] Add more explanatory text throughout
+		- [x] Reorganize the vignette to make more sense (MCIA before Seurat)
+		- [ ] Make a workflow diagram ([Whimsical](https://whimsical.com/mcia-vignette-2-XDboywf6zM1zFNLDmLMKch))
+			- [x] Start it ("MCIA Vignette 2")
+			- [x] Include it in the vignette (either in inst/img or in vignettes/images)
+			- [ ] Clean it up
+			- [ ] Give credit to Whimsical?
+	- [ ] Code chunks and the notebook
+		- [x] Fix code chunk evaluation and dependencies
+		- [x] Add `eval = TRUE` (for now) to chunks that are under active development/testing
+		- [ ] Remove `eval = FALSE` from individual chunks once everything works properly
+		- [ ] Name all of the code chunks
+		- [x] Experiment with other notebook options (e.g. like with the table of contents)
+		- [ ] Remove `library(tidyverse)` (and rewrite associated code) or include it in the package
+		- [x] Display the required packages
+		- [ ] Set `out.width = "100%"`?
+		- [ ] Use `knitr::kable()`?
 	- [ ] Data Overview
 		- [x] Test out the inclusion of single-cell data (from various sources)
 		- [ ] Check the data sizes
@@ -40,14 +60,19 @@ Welcome to the [nipalsMCIA](https://github.com/Muunraker/nipalsMCIA) wiki! On th
 		- [ ] Save the metadata as well?
 		- [ ] Consider using a different dataset with more distinct cell types
 			- [ ] Test the [Stoeckius data](https://www.bioconductor.org/packages/release/data/experiment/vignettes/SingleCellMultiModal/inst/doc/CITEseq.html#3_CITE-seq_dataset)
+		- [ ] Remove all of the `file.path("..", "data", ...)` calls
+		- [ ] Comment out all of the `saveRDS()` calls
 	- [ ] Data Specifics
 		- [ ] TENxPBMCData
 			- [x] Read it in
-			- [ ] Properly convert to Seurat from SingleCellExperiment
+			- [x] Properly convert to Seurat from SingleCellExperiment
 				- [x] Check the "Logcounts not available for CITEseq" issue
-				- [ ] Deal with DelayedAssay format which is stopping the conversion
+				- [x] Deal with DelayedAssay format which is stopping the conversion
+				- [ ] Add metadata from `rowData` and `colData`
+			- [ ] Compare the MCIA results from using the SCE format vs. Seurat's format
 			- [ ] Show how to read in 10x data using [DropletUtils](https://bioconductor.org/packages/3.16/data/experiment/vignettes/DropletTestFiles/inst/doc/motivation.html)?
 			- [ ] Deal with `TENxPBMCData` package (add to DESCRIPTION or comment out)
+			- [x] Somehow show the example printout without needing to have the package installed
 		- [x] 10x Genomics
 			- [x] Show how to download and extract the data via bash from 10x
 			- [x] Load in the needed files
@@ -58,23 +83,16 @@ Welcome to the [nipalsMCIA](https://github.com/Muunraker/nipalsMCIA) wiki! On th
 			- [x] Use `file.path` (or something similar) throughout
 		- [ ] Seurat
 			- [x] Show how to convert the data to Seurat form
-			- [ ] Save and load the Seurat objects?
+			- [x] Save and load the Seurat objects?
 		- [ ] For MCIA
 			- [ ] Show how the _data_blocks_sc.RDA_ file was created
 			- [ ] Explain what the data format needs to be for MCIA to work
 			- [ ] Make sure that it is in the proper format for MCIA
 				- [ ] Add in the "use of a suffix at the end of each variable name"
 				- [x] Transpose the rows and columns?
-	- [ ] Code chunks and the notebook
-		- [x] Fix code chunk evaluation and dependencies
-		- [x] Add `eval = TRUE` (for now) to chunks that are under active development/testing
-		- [ ] Remove `eval = FALSE` from individual chunks once everything works properly
-		- [ ] Include personal code chunk for loading/installing packages?
-		- [ ] Name all of the code chunks
-		- [ ] Experiment with other notebook options (e.g. like with the table of contents)
-		- [ ] Remove `library(tidyverse)` (and rewrite associated code) or include it in the package
 	- [ ] Single cell analysis with Seurat
-		- [ ] Set the right dimensions for all of the figures
+		- [x] Set the right dimensions for all of the figures
+		- [ ] Set proper QC cut-offs
 		- [ ] Finish annotating the GEX data
 		- [x] Include the ADT in the dot plot
 		- [ ] Save and load in the objects properly here?
@@ -94,15 +112,12 @@ Welcome to the [nipalsMCIA](https://github.com/Muunraker/nipalsMCIA) wiki! On th
 		- [ ] "block-level embedding of the mrna alone **does** give clusters, which we should expect.  We don't currently have an option to just plot one or another block, but it may be worth exploring."
 		- [ ] Check why the ADT data is being so heavily weighted (`block_weights_heatmap`)
 		- [ ] Have everyone else (@Anna, @Max and @Joaquin) try to run it as well
-	- [ ] Reorganize the vignette to make more sense
-	- [ ] Make a workflow diagram
-		- [x] Start it ("MCIA Vignette 2")
-		- [ ] Include it in the vignette
 - [ ] Double check `get_colors`
   - [ ] Switch to using `setNames`?
 - [ ] Try making a release notes file
   - [x] Link to an explanation of versioning in the wiki
 - [ ] Experiment with where the legend plots in the figures?
+- [ ] Check if committing images is a good idea
 
 ### All
 - [ ] Merge code-development into master?
@@ -116,7 +131,7 @@ Welcome to the [nipalsMCIA](https://github.com/Muunraker/nipalsMCIA) wiki! On th
   - [x] `<-` instead of `=`
   - [x] " instead of '
   - [ ] Proper file paths e.g. with `file.path` or `here::here()`
-  - [ ] Named code chunks (make sure to use - instead of spaces)
+  - [ ] Named code chunks (make sure to use `-` instead of spaces)
   - [x] Code formatting e.g. spaces around `=`
   - [ ] Ensure parameter names are consistent across functions
   - [ ] Text formatting
@@ -137,6 +152,7 @@ Welcome to the [nipalsMCIA](https://github.com/Muunraker/nipalsMCIA) wiki! On th
 - [ ] Write bioinformatics note
   - [ ] Include how we show how to deal with single cell data
 - [ ] Make a logo
+- [ ] Check for color blindness
 - [x] Change metadata_NCI60 to dataframe format 
 
 
