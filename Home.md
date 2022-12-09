@@ -38,6 +38,7 @@ Welcome to the [nipalsMCIA](https://github.com/Muunraker/nipalsMCIA) wiki! On th
 			- [x] Include it in the vignette (either in inst/img or in vignettes/images)
 			- [ ] Clean it up
 			- [ ] Give credit to Whimsical?
+		- [ ] Explain what parts might change if the dataset or markers used is changed by a user (e.g. figure dimensions)
 	- [ ] Code chunks and the notebook
 		- [x] Fix code chunk evaluation and dependencies
 		- [x] Add `eval = TRUE` (for now) to chunks that are under active development/testing
@@ -94,6 +95,7 @@ Welcome to the [nipalsMCIA](https://github.com/Muunraker/nipalsMCIA) wiki! On th
 		- [x] Set the right dimensions for all of the figures
 		- [ ] Set proper QC cut-offs
 		- [ ] Finish annotating the GEX data
+		- [ ] Change the UMAP colors
 		- [x] Include the ADT in the dot plot
 		- [ ] Save and load in the objects properly here?
 	- [ ] MCIA
@@ -108,12 +110,12 @@ Welcome to the [nipalsMCIA](https://github.com/Muunraker/nipalsMCIA) wiki! On th
 		- [x] Save the proper object (4193 rows instead of 5247 rows)
 		- [ ] Rerun with the proper object
 			- [ ] Check the order of the cells
-			- [ ] Make sure the metadata is all one-to-one with the data
+			- [x] Make sure the metadata is all one-to-one with the data
 		- [ ] "block-level embedding of the mrna alone **does** give clusters, which we should expect.  We don't currently have an option to just plot one or another block, but it may be worth exploring."
 		- [ ] Check why the ADT data is being so heavily weighted (`block_weights_heatmap`)
 		- [ ] Have everyone else (@Anna, @Max and @Joaquin) try to run it as well
 - [ ] Double check `get_colors`
-  - [ ] Switch to using `setNames`?
+  - [ ] Switch to using [`setNames`](https://www.r-bloggers.com/2020/03/how-to-standardize-group-colors-in-data-visualizations-in-r/)?
 - [ ] Try making a release notes file
   - [x] Link to an explanation of versioning in the wiki
 - [ ] Experiment with where the legend plots in the figures?
@@ -140,9 +142,10 @@ Welcome to the [nipalsMCIA](https://github.com/Muunraker/nipalsMCIA) wiki! On th
   - [x] Run lintr on everything
   - [ ] Make sure all of the figures have pre-set dimensions
   - [ ] Reorganize functions calls to have the arguments in the same order as in the documentation
+- [ ] Close any outstanding [issues](https://github.com/Muunraker/nipalsMCIA/issues)
 - [ ] Update the `inst/CITATION` file
 - [ ] Update the NEWS file
-- [ ] Update the README
+- [ ] Update the README (including images)
 - [ ] Update DESCRIPTION
 	- [ ] Include `rmdformats`?
 - [ ] Add a description to the GitHub page

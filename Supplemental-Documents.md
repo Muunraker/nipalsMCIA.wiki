@@ -9,6 +9,6 @@ View only: https://www.overleaf.com/read/rqyfbsrxmfxc
 
 Comment only: https://whimsical.com/mcia-pipeline-vignette-prototype-M2rjHm2X9XBtA2GFK4xgxc
 
-**Vignette 2 Workflow** (*tentative*)
+**Vignette 2 Workflow**
 
 Comment only: https://whimsical.com/mcia-vignette-2-XDboywf6zM1zFNLDmLMKch
