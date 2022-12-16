@@ -93,10 +93,14 @@ Welcome to the [nipalsMCIA](https://github.com/Muunraker/nipalsMCIA) wiki! On th
 				- [x] Transpose the rows and columns?
 	- [ ] Single cell analysis with Seurat
 		- [x] Set the right dimensions for all of the figures
-		- [ ] Set proper QC cut-offs
+		- [x] Improve formatting (project name, barcodes, etc.)
+		- [x] Set proper QC cut-offs
+		- [ ] Work in the ADT data
 		- [ ] Finish annotating the GEX data
 		- [ ] Change the UMAP colors
 		- [x] Include the ADT in the dot plot
+		- [ ] Test the structure of the generated metadata
+		- [ ] Properly cite the methods/code
 		- [ ] Save and load in the objects properly here?
 	- [ ] MCIA
 		- [x] **Get an initial pass of the decomposition running**
@@ -114,6 +118,10 @@ Welcome to the [nipalsMCIA](https://github.com/Muunraker/nipalsMCIA) wiki! On th
 		- [ ] "block-level embedding of the mrna alone **does** give clusters, which we should expect.  We don't currently have an option to just plot one or another block, but it may be worth exploring."
 		- [ ] Check why the ADT data is being so heavily weighted (`block_weights_heatmap`)
 		- [ ] Have everyone else (@Anna, @Max and @Joaquin) try to run it as well
+		- [ ] See what the results look like with just one data type (should resemble PCA)
+		- [ ] Double check that the metadata rows are being aligned properly with the input data
+		- [ ] Check the new pre-processing method
+		- [ ] Check the top features
 - [ ] Double check `get_colors`
   - [ ] Switch to using [`setNames`](https://www.r-bloggers.com/2020/03/how-to-standardize-group-colors-in-data-visualizations-in-r/)?
 - [ ] Try making a release notes file
@@ -142,6 +150,7 @@ Welcome to the [nipalsMCIA](https://github.com/Muunraker/nipalsMCIA) wiki! On th
   - [x] Run lintr on everything
   - [ ] Make sure all of the figures have pre-set dimensions
   - [ ] Reorganize functions calls to have the arguments in the same order as in the documentation
+- [ ] Use [download urls](https://docs.ropensci.org/piggyback/reference/pb_download_url.html) so we aren't dependent on loading in piggyback?
 - [ ] Close any outstanding [issues](https://github.com/Muunraker/nipalsMCIA/issues)
 - [ ] Update the `inst/CITATION` file
 - [ ] Update the NEWS file
