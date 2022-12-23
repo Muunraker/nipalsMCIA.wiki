@@ -37,10 +37,13 @@ Welcome to the [nipalsMCIA](https://github.com/Muunraker/nipalsMCIA) wiki! On th
 			- [x] Start it ("MCIA Vignette 2")
 			- [x] Include it in the vignette (either in inst/img or in vignettes/images)
 			- [ ] Clean it up
+			- [ ] Add back which data files connect to what
 			- [ ] Give credit to Whimsical?
 		- [ ] Explain what parts might change if the dataset or markers used is changed by a user (e.g. figure dimensions)
+		- [x] Make the names more distinctive in the sidebar e.g. “Deep dive: Seurat analysis”
+		- [x] Look into adding links to the introduction section e.g. “If you have already processed your data, click here.”
 	- [ ] Code chunks and the notebook
-		- [x] Fix code chunk evaluation and dependencies
+		- [ ] Fix code chunk evaluation and dependencies
 		- [x] Add `eval = TRUE` (for now) to chunks that are under active development/testing
 		- [ ] Remove `eval = FALSE` from individual chunks once everything works properly
 		- [ ] Name all of the code chunks
@@ -51,18 +54,21 @@ Welcome to the [nipalsMCIA](https://github.com/Muunraker/nipalsMCIA) wiki! On th
 		- [ ] Use `knitr::kable()`?
 	- [ ] Data Overview
 		- [x] Test out the inclusion of single-cell data (from various sources)
-		- [ ] Check the data sizes
+		- [x] Check the data sizes
 		- [ ] Read through [R Packages (2e) - 8 Data](https://r-pkgs.org/data.html)
-		- [ ] Choose variable names (e.g. `data` vs. `data_sc` vs. `data_blocks_sc`)
+		- [x] Choose variable names (e.g. `data` vs. `data_sc` vs. `data_blocks_sc`)
 		- [ ] Rda vs Rds objects
 			- [ ] Error when running 'Check': _Please use e.g. ‘inst/extdata’ for non-R data files_
-			- [ ] Try saving multiple objects into a Rda file
-			- [ ] Fix the piggyback upload
-		- [ ] Save the metadata as well?
-		- [ ] Consider using a different dataset with more distinct cell types
+			- [ ] Try saving multiple objects into a single Rda file
+			- [x] Fix the piggyback upload
+		- [x] Save the metadata as well
+		- [ ] Save the metrics summary?
+		- [ ] Consider using a different dataset with more distinct cell types?
 			- [ ] Test the [Stoeckius data](https://www.bioconductor.org/packages/release/data/experiment/vignettes/SingleCellMultiModal/inst/doc/CITEseq.html#3_CITE-seq_dataset)
 		- [ ] Remove all of the `file.path("..", "data", ...)` calls
+		- [ ] Remove all of the `piggyback` uploads
 		- [ ] Comment out all of the `saveRDS()` calls
+		- [ ] Perhaps exclude the large data files (e.g. the processed Seurat object)
 	- [ ] Data Specifics
 		- [ ] TENxPBMCData
 			- [x] Read it in
@@ -86,20 +92,21 @@ Welcome to the [nipalsMCIA](https://github.com/Muunraker/nipalsMCIA) wiki! On th
 			- [x] Show how to convert the data to Seurat form
 			- [x] Save and load the Seurat objects?
 		- [ ] For MCIA
-			- [ ] Show how the _data_blocks_sc.RDA_ file was created
-			- [ ] Explain what the data format needs to be for MCIA to work
+			- [x] Show how the _data_blocks_sc.RDA_ file was created
+			- [x] Explain what the data format needs to be for MCIA to work
 			- [ ] Make sure that it is in the proper format for MCIA
-				- [ ] Add in the "use of a suffix at the end of each variable name"
+				- [ ] Add in the "use of a suffix at the end of each variable name"?
 				- [x] Transpose the rows and columns?
 	- [ ] Single cell analysis with Seurat
 		- [x] Set the right dimensions for all of the figures
 		- [x] Improve formatting (project name, barcodes, etc.)
 		- [x] Set proper QC cut-offs
-		- [ ] Work in the ADT data
+		- [x] Work in the ADT data
 		- [ ] Finish annotating the GEX data
 		- [ ] Change the UMAP colors
 		- [x] Include the ADT in the dot plot
-		- [ ] Test the structure of the generated metadata
+		- [x] Test the structure of the generated metadata
+		- [x] Write the annotations to a csv file
 		- [ ] Properly cite the methods/code
 		- [ ] Save and load in the objects properly here?
 	- [ ] MCIA
@@ -112,7 +119,7 @@ Welcome to the [nipalsMCIA](https://github.com/Muunraker/nipalsMCIA) wiki! On th
 		- [x] Apply the annotations to Anna's Global Factor Plot
 		- [x] Test how long it takes the decomposition to run
 		- [x] Save the proper object (4193 rows instead of 5247 rows)
-		- [ ] Rerun with the proper object
+		- [x] Rerun with the proper object
 			- [ ] Check the order of the cells
 			- [x] Make sure the metadata is all one-to-one with the data
 		- [ ] "block-level embedding of the mrna alone **does** give clusters, which we should expect.  We don't currently have an option to just plot one or another block, but it may be worth exploring."
@@ -120,8 +127,9 @@ Welcome to the [nipalsMCIA](https://github.com/Muunraker/nipalsMCIA) wiki! On th
 		- [ ] Have everyone else (@Anna, @Max and @Joaquin) try to run it as well
 		- [ ] See what the results look like with just one data type (should resemble PCA)
 		- [ ] Double check that the metadata rows are being aligned properly with the input data
-		- [ ] Check the new pre-processing method
-		- [ ] Check the top features
+		- [x] Check the new pre-processing method
+		- [x] Check the top features
+		- [ ] Deal with the heavy tailed distributions
 - [ ] Double check `get_colors`
   - [ ] Switch to using [`setNames`](https://www.r-bloggers.com/2020/03/how-to-standardize-group-colors-in-data-visualizations-in-r/)?
 - [ ] Try making a release notes file
@@ -134,6 +142,7 @@ Welcome to the [nipalsMCIA](https://github.com/Muunraker/nipalsMCIA) wiki! On th
 - [ ] Discuss having unit tests
 - [ ] Ask lab members to test out the package
 - [ ] Check for consistent language across the vignettes
+  - [ ] Add links to mentioned sections in vignettes with `[section name]`
 - [ ] Make sure all comments are cleaned up
 	- [x] "## Should make into a function" in vignette 1
 	- [ ] \<!-- Temporarily comment out pathway analysis -->
