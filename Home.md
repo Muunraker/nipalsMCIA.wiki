@@ -19,8 +19,7 @@ Welcome to the [nipalsMCIA](https://github.com/Muunraker/nipalsMCIA) wiki! On th
 - [ ] @Max - Take another pass at math of vignette 1
 - [x] Change block normalizing to variance not standard deviation (?) - Currently dividing by the stdev [sqrt(total variance)]
 - [ ] Largest eigenvalue from result of NIPALS? - reduce the number of calculations by removing svds and using \<Max description> - speedup
-- [ ] Fix block variance calculation for all preprocessing methods
-- [ ] Modify get_TV() to remove centering (assume all matrices are centered) 
+- [x] Fix block variance calculation for all preprocessing methods
 
 ### Anna
 - [ ] Add additional description to Vignette 3
