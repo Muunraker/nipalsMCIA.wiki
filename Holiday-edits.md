@@ -1,6 +1,6 @@
 
 ***
-### 12-27-22
+### 12-28-22
 
 <ul>
 <li> Updated `predict_gs.R` to include new preprocessing methods for the test data.  In case issue, older version is in `tests/predict_gs_old.R` </li> 
@@ -17,7 +17,7 @@ The notes are <a href="https://docs.google.com/document/d/1lqoBXiSU_edqrsUL09MzZ
 </ul>
 
 Next steps:
-* Run CMD check, biocCheck -> report results
+* Run biocCheck -> report results
 * Test out some of the new functionality.
 * Where is pathway analysis?
 
