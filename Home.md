@@ -45,7 +45,7 @@ Welcome to the [nipalsMCIA](https://github.com/Muunraker/nipalsMCIA) wiki! On th
 		- [ ] Fix code chunk evaluation and dependencies
 		- [x] Add `eval = TRUE` (for now) to chunks that are under active development/testing
 		- [ ] Remove `eval = FALSE` from individual chunks once everything works properly
-		- [ ] Name all of the code chunks
+		- [x] Name all of the code chunks
 		- [x] Experiment with other notebook options (e.g. like with the table of contents)
 		- [ ] Remove `library(tidyverse)` (and rewrite associated code) or include it in the package
 		- [x] Display the required packages
