@@ -1,6 +1,6 @@
 ### Holiday edits
 
-#### Initial updates to vignette and code
+#### Updates to vignette(s) and code
 * Updated `predict_gs.R` to include new preprocessing methods for the test data.  In case issue, older version is in `tests/predict_gs_old.R` 
 * Moved Vignette 4 to /tests directory since not actually a vignette
     * Want to move these out of /tests and into an archive or something of the sort.
@@ -12,8 +12,11 @@
 * Results of `BiocCheck('.')` show 0 errors, 4 warnings, and 12 notes.
 The notes are <a href="https://docs.google.com/document/d/1LLb_SrgUJkfvRYJldBXIVKs_kk4qPVWcRijojnxmwhM/edit?usp=sharing">here</a>.
 
+#### Notes on Vignettes
+* Joaquin: is the Pathway analysis supposed to be included in Vignette 1?
+* Edel: can you please log-transform the sc data like I did in the sample that I sent (log2(x+1))?  This results in more well-defined clusters.  While the current results do show the different subtypes extending in different directions, I would argue for the log-transform since we see better boundaries between the subtypes (possibly due to a reduction of influence by extreme values).
+ 
 #### Next steps
-* Review each vignette and update/comment as needed (check if pathway analysis included).
 * Test out some of the new functionality (e.g. pre-processing).
 * Review submission instructions
 
