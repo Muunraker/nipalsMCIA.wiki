@@ -13,7 +13,12 @@
 The notes are <a href="https://docs.google.com/document/d/1LLb_SrgUJkfvRYJldBXIVKs_kk4qPVWcRijojnxmwhM/edit?usp=sharing">here</a>.
 
 #### Notes on Vignettes
-* Joaquin: is the Pathway analysis supposed to be included in Vignette 1?
+* Joaquin
+     * Is the Pathway analysis supposed to be included in Vignette 1?
+     * Description of the `global_scores_heatmap()` functions should be changed.
+          * Currently, it is (l. 241-242): "You may also be interested in viewing how each factor contributes to each sample..."
+          * This is not accurate - `global_scores_heatmap()` visualizes the global scores (clustered) for > 2 dimensions, whereas `projection_plot()` visualizes the global scores for the first two dimensions (or, any two dimensions chosen by the user).  So, I would recommend changing the description to something like "All global factor scores for samples can be viewed using a heatmap", or something of this sort. 
+
 * Edel: can you please log-transform the sc data like I did in the sample that I sent (log2(x+1))?  This results in more well-defined clusters.  While the current results do show the different subtypes extending in different directions, I would argue for the log-transform since we see better boundaries between the subtypes (possibly due to a reduction of influence by extreme values).
  
 #### Next steps
