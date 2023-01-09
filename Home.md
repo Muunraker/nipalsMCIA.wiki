@@ -31,43 +31,46 @@ Welcome to the [nipalsMCIA](https://github.com/Muunraker/nipalsMCIA) wiki! On th
 		- [x] Add an introduction section
 			- [ ] Explain how it connects to vignette 1
 		- [ ] Add more explanatory text throughout
+			- [ ] Explain each MCIA plot
 		- [x] Reorganize the vignette to make more sense (MCIA before Seurat)
 		- [ ] Make a workflow diagram ([Whimsical](https://whimsical.com/mcia-vignette-2-XDboywf6zM1zFNLDmLMKch))
 			- [x] Start it ("MCIA Vignette 2")
 			- [x] Include it in the vignette (either in inst/img or in vignettes/images)
-			- [ ] Clean it up
-			- [ ] Add back which data files connect to what
+			- [x] Clean it up
+			- [x] Add back which data files connect to what
+			- [ ] Make the colors work for color blindness
 			- [ ] Give credit to Whimsical?
 		- [ ] Explain what parts might change if the dataset or markers used is changed by a user (e.g. figure dimensions)
 		- [x] Make the names more distinctive in the sidebar e.g. “Deep dive: Seurat analysis”
 		- [x] Look into adding links to the introduction section e.g. “If you have already processed your data, click here.”
+		- [ ] Have everyone else (@Anna, @Max and @Joaquin) try to run it as well
 	- [ ] Code chunks and the notebook
 		- [ ] Fix code chunk evaluation and dependencies
 		- [x] Add `eval = TRUE` (for now) to chunks that are under active development/testing
 		- [ ] Remove `eval = FALSE` from individual chunks once everything works properly
 		- [x] Name all of the code chunks
 		- [x] Experiment with other notebook options (e.g. like with the table of contents)
-		- [ ] Remove `library(tidyverse)` (and rewrite associated code) or include it in the package
+		- [x] Remove `library(tidyverse)` (and rewrite associated code) or include it in the package
 		- [x] Display the required packages
 		- [ ] Set `out.width = "100%"`?
 		- [ ] Use `knitr::kable()`?
 	- [ ] Data Overview
 		- [x] Test out the inclusion of single-cell data (from various sources)
 		- [x] Check the data sizes
-		- [ ] Read through [R Packages (2e) - 8 Data](https://r-pkgs.org/data.html)
 		- [x] Choose variable names (e.g. `data` vs. `data_sc` vs. `data_blocks_sc`)
 		- [ ] Rda vs Rds objects
 			- [ ] Error when running 'Check': _Please use e.g. ‘inst/extdata’ for non-R data files_
 			- [ ] Try saving multiple objects into a single Rda file
+			- [ ] Check RDS vs RDA data file sizes
 			- [x] Fix the piggyback upload
 		- [x] Save the metadata as well
 		- [ ] Save the metrics summary?
 		- [ ] Consider using a different dataset with more distinct cell types?
 			- [ ] Test the [Stoeckius data](https://www.bioconductor.org/packages/release/data/experiment/vignettes/SingleCellMultiModal/inst/doc/CITEseq.html#3_CITE-seq_dataset)
-		- [ ] Remove all of the `file.path("..", "data", ...)` calls
+		- [x] Remove all of the `file.path("..", "data", ...)` calls
 		- [ ] Remove all of the `piggyback` uploads
-		- [ ] Comment out all of the `saveRDS()` calls
-		- [ ] Perhaps exclude the large data files (e.g. the processed Seurat object)
+		- [x] Comment out all of the `saveRDS()` calls (or set `eval = FALSE`)
+		- [ ] Perhaps exclude the large data files (e.g. the processed Seurat object)?
 	- [ ] Data Specifics
 		- [ ] TENxPBMCData
 			- [x] Read it in
@@ -123,12 +126,16 @@ Welcome to the [nipalsMCIA](https://github.com/Muunraker/nipalsMCIA) wiki! On th
 			- [x] Make sure the metadata is all one-to-one with the data
 		- [ ] "block-level embedding of the mrna alone **does** give clusters, which we should expect.  We don't currently have an option to just plot one or another block, but it may be worth exploring."
 		- [ ] Check why the ADT data is being so heavily weighted (`block_weights_heatmap`)
-		- [ ] Have everyone else (@Anna, @Max and @Joaquin) try to run it as well
 		- [ ] See what the results look like with just one data type (should resemble PCA)
 		- [ ] Double check that the metadata rows are being aligned properly with the input data
 		- [x] Check the new pre-processing method
 		- [x] Check the top features
 		- [ ] Deal with the heavy tailed distributions
+		- [ ] Alphabetize the cell types in the projection plot
+	- [ ] Anna's suggestions:
+		- [ ] log-transform the data like Anna did (to get better cluster definitions)
+		- [x] Plot using the eigenvalue scree plot e.g. `global_scores_eigenvalues_plot(mcia_results_sc)`
+		- [x] Use the `largest_sv` option for block preprocessing
 - [ ] Double check `get_colors`
   - [ ] Switch to using [`setNames`](https://www.r-bloggers.com/2020/03/how-to-standardize-group-colors-in-data-visualizations-in-r/)?
 - [ ] Try making a release notes file
@@ -165,6 +172,7 @@ Welcome to the [nipalsMCIA](https://github.com/Muunraker/nipalsMCIA) wiki! On th
 - [ ] Update the README (including images)
 - [ ] Update DESCRIPTION
 	- [ ] Include `rmdformats`?
+	- [ ] Make sure that packages imported here are also in NAMESPACE
 - [ ] Add a description to the GitHub page
 	- [ ] Generate a GitHub pages website from the vignettes?
 - [ ] Convert package to Bioconductor format (Notes in Development Notes page)
