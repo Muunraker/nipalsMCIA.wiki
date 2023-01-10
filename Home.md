@@ -45,22 +45,25 @@ Welcome to the [nipalsMCIA](https://github.com/Muunraker/nipalsMCIA) wiki! On th
 		- [x] Look into adding links to the introduction section e.g. “If you have already processed your data, click here.”
 		- [ ] Have everyone else (@Anna, @Max and @Joaquin) try to run it as well
 	- [ ] Code chunks and the notebook
-		- [ ] Fix code chunk evaluation and dependencies
+		- [ ] Add code chunk dependencies
 		- [x] Add `eval = TRUE` (for now) to chunks that are under active development/testing
-		- [ ] Remove `eval = FALSE` from individual chunks once everything works properly
+		- [x] Remove `eval = FALSE` from individual chunks once everything works properly
 		- [x] Name all of the code chunks
 		- [x] Experiment with other notebook options (e.g. like with the table of contents)
 		- [x] Remove `library(tidyverse)` (and rewrite associated code) or include it in the package
 		- [x] Display the required packages
 		- [ ] Set `out.width = "100%"`?
 		- [ ] Use `knitr::kable()`?
+		- [ ] Remove duplicate code and commented out code
+		- [ ] Decide which code blocks to hide and which to show
+		- [ ] Check that the tabset works properly
 	- [ ] Data Overview
 		- [x] Test out the inclusion of single-cell data (from various sources)
 		- [x] Check the data sizes
 		- [x] Choose variable names (e.g. `data` vs. `data_sc` vs. `data_blocks_sc`)
 		- [ ] Rda vs Rds objects
 			- [ ] Error when running 'Check': _Please use e.g. ‘inst/extdata’ for non-R data files_
-			- [ ] Try saving multiple objects into a single Rda file
+			- [x] Try saving multiple objects into a single Rda file
 			- [ ] Check RDS vs RDA data file sizes
 			- [x] Fix the piggyback upload
 		- [x] Save the metadata as well
@@ -109,8 +112,9 @@ Welcome to the [nipalsMCIA](https://github.com/Muunraker/nipalsMCIA) wiki! On th
 		- [x] Include the ADT in the dot plot
 		- [x] Test the structure of the generated metadata
 		- [x] Write the annotations to a csv file
+		- [x] Add an example of checking annotations
 		- [ ] Properly cite the methods/code
-		- [ ] Save and load in the objects properly here?
+		- [ ] Fix "## Warning: Cannot find identity NA"
 	- [ ] MCIA
 		- [x] **Get an initial pass of the decomposition running**
 			- [x] `preproc_method = "none"`
@@ -124,16 +128,17 @@ Welcome to the [nipalsMCIA](https://github.com/Muunraker/nipalsMCIA) wiki! On th
 		- [x] Rerun with the proper object
 			- [ ] Check the order of the cells
 			- [x] Make sure the metadata is all one-to-one with the data
+			- [ ] Double check that the metadata rows are being aligned properly with the input data
 		- [ ] "block-level embedding of the mrna alone **does** give clusters, which we should expect.  We don't currently have an option to just plot one or another block, but it may be worth exploring."
 		- [ ] Check why the ADT data is being so heavily weighted (`block_weights_heatmap`)
 		- [ ] See what the results look like with just one data type (should resemble PCA)
-		- [ ] Double check that the metadata rows are being aligned properly with the input data
 		- [x] Check the new pre-processing method
 		- [x] Check the top features
-		- [ ] Deal with the heavy tailed distributions
+		- [x] Deal with the heavy tailed distributions
 		- [ ] Alphabetize the cell types in the projection plot
-	- [ ] Anna's suggestions:
-		- [ ] log-transform the data like Anna did (to get better cluster definitions)
+	- [x] Anna's suggestions:
+		- [x] log-transform the data like Anna did (to get better cluster definitions)
+			- [ ] Show the histograms?
 		- [x] Plot using the eigenvalue scree plot e.g. `global_scores_eigenvalues_plot(mcia_results_sc)`
 		- [x] Use the `largest_sv` option for block preprocessing
 - [ ] Double check `get_colors`
