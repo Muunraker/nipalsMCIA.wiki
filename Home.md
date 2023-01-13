@@ -44,6 +44,9 @@ Welcome to the [nipalsMCIA](https://github.com/Muunraker/nipalsMCIA) wiki! On th
 		- [x] Make the names more distinctive in the sidebar e.g. “Deep dive: Seurat analysis”
 		- [x] Look into adding links to the introduction section e.g. “If you have already processed your data, click here.”
 		- [ ] Have everyone else (@Anna, @Max and @Joaquin) try to run it as well
+		- [ ] Paths [change](https://github.com/rstudio/rstudio/issues/2595) between inline and console printouts
+		- [ ] Why are some of the code buttons missing?
+		- [ ] Check if Seurat has to be included in the description
 	- [ ] Code chunks and the notebook
 		- [ ] Add code chunk dependencies
 		- [x] Add `eval = TRUE` (for now) to chunks that are under active development/testing
@@ -73,7 +76,7 @@ Welcome to the [nipalsMCIA](https://github.com/Muunraker/nipalsMCIA) wiki! On th
 		- [x] Remove all of the `file.path("..", "data", ...)` calls
 		- [ ] Remove all of the `piggyback` uploads
 		- [x] Comment out all of the `saveRDS()` calls (or set `eval = FALSE`)
-		- [ ] Perhaps exclude the large data files (e.g. the processed Seurat object)?
+		- [ ] Perhaps exclude the large data files (e.g. the processed or the annotated Seurat object)?
 	- [ ] Data Specifics
 		- [ ] TENxPBMCData
 			- [x] Read it in
@@ -107,8 +110,8 @@ Welcome to the [nipalsMCIA](https://github.com/Muunraker/nipalsMCIA) wiki! On th
 		- [x] Improve formatting (project name, barcodes, etc.)
 		- [x] Set proper QC cut-offs
 		- [x] Work in the ADT data
-		- [ ] Finish annotating the GEX data
-		- [ ] Change the UMAP colors
+		- [x] Finish annotating the GEX data
+		- [x] Change the UMAP colors
 		- [x] Include the ADT in the dot plot
 		- [x] Test the structure of the generated metadata
 		- [x] Write the annotations to a csv file
@@ -136,6 +139,8 @@ Welcome to the [nipalsMCIA](https://github.com/Muunraker/nipalsMCIA) wiki! On th
 		- [x] Check the top features
 		- [x] Deal with the heavy tailed distributions
 		- [ ] Alphabetize the cell types in the projection plot
+		- [ ] Match the Seurat colors?
+		- [ ] Add plots from vignette 1 e.g. the scree plots of top features
 	- [x] Anna's suggestions:
 		- [x] log-transform the data like Anna did (to get better cluster definitions)
 			- [ ] Show the histograms?
@@ -147,11 +152,12 @@ Welcome to the [nipalsMCIA](https://github.com/Muunraker/nipalsMCIA) wiki! On th
   - [x] Link to an explanation of versioning in the wiki
 - [ ] Experiment with where the legend plots in the figures?
 - [ ] Check if committing images is a good idea
+- [ ] Fix little issues from the `BiocCheck$notes` section e.g. adding line break, seq_along
 
 ### All
 - [ ] Merge code-development into master?
 - [ ] Discuss having unit tests
-- [ ] Ask lab members to test out the package
+- [ ] Ask lab members to test out the package (tutorials or on some data if possible)
 - [ ] Check for consistent language across the vignettes
   - [ ] Add links to mentioned sections in vignettes with `[section name]`
 - [ ] Make sure all comments are cleaned up
