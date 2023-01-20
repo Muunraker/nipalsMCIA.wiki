@@ -125,6 +125,20 @@ Welcome to the [nipalsMCIA](https://github.com/Muunraker/nipalsMCIA) wiki! On th
 - [ ] Check for color blindness
 - [x] Change metadata_NCI60 to dataframe format 
 
+## Minutes
+### 2023.01.20 
+- @Anyone - Citation should just link to Github until we publish
+- @Anyone: Resolve all GitHub issues, we ended up using the wiki for issues more
+- @Anna - Coloring for vis_ord_loadings() needs to be fixed
+- @Edel - Asking about licenses to Suzana
+  - Affero General Public License 3.0 seems good
+- @Joaquin - Add back the license md file, license will be described by both this license file and within the DESCRIPTION file
+- @Joaquin - Making a new repository called "nipalsMCIA-Dev" where we will put our developer notes and continue our mini-tutorials
+- @Max - Merge the code-dev branch with main
+- Note: It's possible to justify warnings and notes to Bioconductor
+- Note: We will submit to Bioconductor really soon, run into problems, and fix them as necessary
+- Note: During the Bioconductor downtime we will work on the note
+- Note: nipalsCPCA is already implemented by using the global scores deflation strategy (MCIA uses the block loadings strategy)
 
 
 
