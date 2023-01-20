@@ -33,7 +33,7 @@ Welcome to the [nipalsMCIA](https://github.com/Muunraker/nipalsMCIA) wiki! On th
 			- [ ] Explain each MCIA plot
 		- [ ] Make a workflow diagram ([Whimsical](https://whimsical.com/mcia-vignette-2-XDboywf6zM1zFNLDmLMKch))
 			- [ ] Add the log-transformation step
-			- [ ] Make the colors work for color blindness
+			- [x] Check that the colors work for color blindness
 			- [ ] Give credit to Whimsical?
 		- [ ] Explain what parts might change if the dataset or markers used is changed by a user (e.g. figure dimensions)
 		- [ ] Have everyone else (@Anna, @Max and @Joaquin) try to run it as well
@@ -47,6 +47,7 @@ Welcome to the [nipalsMCIA](https://github.com/Muunraker/nipalsMCIA) wiki! On th
 		- [ ] Remove duplicate code and commented out code
 		- [ ] Decide which code blocks to hide and which to show
 		- [ ] Check that the tabset works properly
+		- [ ] Copy code to the clipboard in the HTML?
 	- [ ] Data Overview
 		- [ ] Rda vs Rds objects
 			- [ ] Check RDS vs RDA data file sizes
@@ -54,7 +55,7 @@ Welcome to the [nipalsMCIA](https://github.com/Muunraker/nipalsMCIA) wiki! On th
 		- [ ] Consider using a different dataset with more distinct cell types?
 			- [ ] Test the [Stoeckius data](https://www.bioconductor.org/packages/release/data/experiment/vignettes/SingleCellMultiModal/inst/doc/CITEseq.html#3_CITE-seq_dataset)
 		- [ ] Remove all of the `piggyback` uploads
-		- [ ] Perhaps exclude the large data files (e.g. the processed or the annotated Seurat object)?
+		- [x] Perhaps exclude the large data files (e.g. the processed or the annotated Seurat object)?
 		- [ ] Find a way to auto-update the tag option in piggyback so it's the latest version
 	- [ ] Data Specifics
 		- [ ] TENxPBMCData
@@ -62,12 +63,16 @@ Welcome to the [nipalsMCIA](https://github.com/Muunraker/nipalsMCIA) wiki! On th
 			- [ ] Compare the MCIA results from using the SCE format vs. Seurat's format
 			- [ ] Show how to read in 10x data using [DropletUtils](https://bioconductor.org/packages/3.16/data/experiment/vignettes/DropletTestFiles/inst/doc/motivation.html)?
 			- [ ] Deal with `TENxPBMCData` package (add to DESCRIPTION or comment out)
+			- [ ] Check for a license for use
 		- [ ] For MCIA
 			- [ ] Add in the "use of a suffix at the end of each variable name"?
 	- [ ] Single cell analysis with Seurat
+		- [ ] Make sure no crucial markers are missing from the db
 		- [ ] Final pass of annotations
+		- [ ] Match the violin plot colors with the UMAP
 		- [ ] Properly cite the methods/code
 		- [ ] Fix "## Warning: Cannot find identity NA"
+		- [ ] Show how to reduce Seurat objects
 	- [ ] MCIA
 		- [ ] Double check the order of the cells
 		- [ ] Double check that the metadata rows are being aligned properly with the input data
@@ -76,21 +81,31 @@ Welcome to the [nipalsMCIA](https://github.com/Muunraker/nipalsMCIA) wiki! On th
 		- [ ] See what the results look like with just one data type (should resemble PCA)
 		- [ ] Alphabetize the cell types in the projection plot
 		- [ ] Match with the Seurat colors?
-		- [ ] Add plots from vignette 1 e.g. the scree plots of top features
+		- [x] Add plots from vignette 1 e.g. the scree plots of top features
 		- [ ] Show the histograms from Anna's suggestion (justification for log-transformation)
+		- [x] Fix the loadings plot having no colors
 - [ ] Double check `get_colors`
 - [ ] Switch to using [`setNames`](https://www.r-bloggers.com/2020/03/how-to-standardize-group-colors-in-data-visualizations-in-r/)?
 - [ ] Try making a release notes file
 - [ ] Experiment with where the legend plots in the figures?
 - [ ] Check if committing images is a good idea
-- [ ] Fix little issues from the `BiocCheck$notes` section e.g. adding line break, seq_along
+- [ ] Fix little issues from the `BiocCheck$notes` section
+	- [ ] adding line break
+	- [ ] `seq_along` instead of `1:...`
+- [ ] Ask Susanna about which license she recommends
 
 ### All
-- [ ] Merge code-development into master?
+- [ ] Merge code-development into master
 - [ ] Discuss having unit tests
 - [ ] Ask lab members to test out the package (tutorials or on some data if possible)
-- [ ] Check for consistent language across the vignettes
-  - [ ] Add links to mentioned sections in vignettes with `[section name]`
+- [ ] Vignettes
+	- [ ] Check for consistencies across vignettes
+		- [ ] Language
+		- [ ] Comments
+		- [ ] Code chunk names
+		- [ ] Loaded packages are actually being used
+	- [x] Add links to mentioned sections in vignettes with `[section name]`
+	- [ ] Final pass on styling (e.g. the date format under "Compiled:")
 - [ ] Make sure all comments are cleaned up
 	- [x] "## Should make into a function" in vignette 1
 	- [ ] \<!-- Temporarily comment out pathway analysis -->
@@ -100,6 +115,7 @@ Welcome to the [nipalsMCIA](https://github.com/Muunraker/nipalsMCIA) wiki! On th
   - [ ] Proper file paths e.g. with `file.path` or `here::here()`
   - [ ] Named code chunks (make sure to use `-` instead of spaces)
   - [x] Code formatting e.g. spaces around `=`
+  - [x] Extraneous spaces
   - [ ] Ensure parameter names are consistent across functions
   - [ ] Text formatting
   - [x] Specify which packages are being used with `::`
@@ -117,6 +133,7 @@ Welcome to the [nipalsMCIA](https://github.com/Muunraker/nipalsMCIA) wiki! On th
 	- [ ] Make sure that packages imported here are also in NAMESPACE
 - [ ] Add a description to the GitHub page
 	- [ ] Generate a GitHub pages website from the vignettes?
+- [ ] Add ORCIDs (if relevant)
 - [ ] Convert package to Bioconductor format (Notes in Development Notes page)
   - [ ] Submit a git issue to https://github.com/Bioconductor/Contributions
 - [ ] Write bioinformatics note
@@ -130,7 +147,7 @@ Welcome to the [nipalsMCIA](https://github.com/Muunraker/nipalsMCIA) wiki! On th
 - @Anyone - Citation should just link to Github until we publish
 - @Anyone: Resolve all GitHub issues, we ended up using the wiki for issues more
 - @Anna - Coloring for vis_ord_loadings() needs to be fixed
-- @Edel - Asking about licenses to Suzana
+- @Edel - Asking about licenses to Susanna
   - Affero General Public License 3.0 seems good
 - @Joaquin - Add back the license md file, license will be described by both this license file and within the DESCRIPTION file
 - @Joaquin - Making a new repository called "nipalsMCIA-Dev" where we will put our developer notes and continue our mini-tutorials
