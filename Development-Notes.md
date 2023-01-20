@@ -98,6 +98,29 @@ Source: http://bioconductor.org/developers/how-to/buildingPackagesForBioc/#:~:te
 - Write a citation file (must be created in `inst/CITATION` and check it with `readCitationFile("inst/CITATION")`
 - Best Practices: https://bioconductor.org/developers/package-guidelines/#:~:text=9.%20r%20code%20and%20best%20practices
 
+#### Errors, Warnings, and Notes We Partially Ignore
+Some warnings and notes are a little impractical for our package so we will fix as many violations as possible but ignore some as necessary. From time to time we will also have some errors that are only temporary so I'll denote those as temporarily ignored. 
+
+Warnings
+- The following files are over 5MB in size:
+
+Notes
+- Avoid redundant 'stop' and 'warn*' in signal conditions (@Joaquin very confused about this one.....after research I still can't find what if the "correct" usage of these functions)
+- Use accessors; don't access S4 class slots via '@' in examples/vignettes.
+- The recommended function length is 50 lines or less. There are 29 functions
+      greater than 50 lines.
+- Consider adding runnable examples to man pages that document exported
+      objects. (seems like some functions are missing examples?)
+- Consider adding unit tests. We strongly encourage them. See
+      https://contributions.bioconductor.org/tests.html (Version 2 should add these?)
+- Consider shorter lines; 111 lines (3%) are > 80 characters long.
+- Cannot determine whether maintainer is subscribed to the Bioc-Devel mailing (Tried this but I don't know the exact solution)
+      list (requires admin credentials). Subscribe here:
+      https://stat.ethz.ch/mailman/listinfo/bioc-devel
+
+Errors
+- .Rbuildignore file includes the 'tests' folder. (shouldn't be coming up but does)
+
 ### Other Resources
 - **Bioconductor Package Submissions** - https://contributions.bioconductor.org/bioconductor-package-submissions.html
 - **Starting the Submission Process** - https://github.com/Bioconductor/Contributions
