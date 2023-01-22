@@ -146,7 +146,7 @@ Welcome to the [nipalsMCIA](https://github.com/Muunraker/nipalsMCIA) wiki! On th
 ### 2023.01.20 
 - [ ] @Anyone - Citation should just link to Github until we publish
 - [ ] @Anyone: Resolve all GitHub issues, we ended up using the wiki for issues more
-- [ ] @Anna - Coloring for vis_ord_loadings() needs to be fixed
+- [x] @Anna - Coloring for vis_ord_loadings() needs to be fixed
 - [ ] @Edel - Asking about licenses to Susanna
   - Affero General Public License 3.0 seems good
 - [ ] @Joaquin - Add back the license md file, license will be described by both this license file and within the DESCRIPTION file
