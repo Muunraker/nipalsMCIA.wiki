@@ -144,7 +144,7 @@ Welcome to the [nipalsMCIA](https://github.com/Muunraker/nipalsMCIA) wiki! On th
 
 ## Minutes
 ### 2023.01.20 
-- [ ] @Anyone - Citation should just link to Github until we publish
+- [x] @Anyone - Citation should just link to Github until we publish
 - [x] @Anyone: Resolve all GitHub issues, we ended up using the wiki for issues more (A.K. note: I closed all issues, although they are still available for viewing - not sure if we can delete entirely...)
 - [x] @Anna - Coloring for vis_ord_loadings() needs to be fixed
 - [ ] @Edel - Asking about licenses to Susanna
